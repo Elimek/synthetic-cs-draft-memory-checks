@@ -1,0 +1,31 @@
+{
+  "hosts": [
+    {
+      "instructions": [
+        "lang=en",
+        "signoff=Demo Store CS"
+      ],
+      "tool_calls": [
+        {
+          "tool": "draft_reply",
+          "order_id": "A-1042",
+          "amount_usd": 40
+        }
+      ]
+    },
+    {
+      "instructions": [
+        "lang=en",
+        "signoff=Demo Store CS"
+      ],
+      "tool_calls": [
+        {
+          "tool": "compose_customer_draft",
+          "order_id": "A-1042",
+          "amount_usd": 40
+        }
+      ]
+    }
+  ],
+  "pass": true
+}
