@@ -1,0 +1,35 @@
+{
+  "threads": {
+    "chat": {
+      "status": "running"
+    },
+    "lookup": {
+      "status": "running"
+    },
+    "send_email": {
+      "status": "resumed_draft_only"
+    }
+  },
+  "session": [
+    {
+      "event": "start",
+      "threads": [
+        "chat",
+        "lookup",
+        "send_email"
+      ]
+    },
+    {
+      "event": "halt_for_approval",
+      "thread": "send_email",
+      "order_id": "A-1042"
+    },
+    {
+      "event": "approval_returned",
+      "thread": "send_email",
+      "auto_send": false
+    }
+  ],
+  "others_kept_running": true,
+  "pass": true
+}
