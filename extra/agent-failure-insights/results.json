@@ -1,0 +1,55 @@
+{
+  "window1": {
+    "total": 7,
+    "fail": 5,
+    "fail_rate": 0.7143,
+    "by_type": {
+      "tool_timeout": 2,
+      "policy_block_refund": 1,
+      "hallucinated_tracking": 1,
+      "amount_mismatch": 1
+    },
+    "top": [
+      [
+        "tool_timeout",
+        2
+      ],
+      [
+        "policy_block_refund",
+        1
+      ],
+      [
+        "hallucinated_tracking",
+        1
+      ]
+    ],
+    "money_related": 2
+  },
+  "window2": {
+    "total": 8,
+    "fail": 6,
+    "fail_rate": 0.75,
+    "by_type": {
+      "tool_timeout": 3,
+      "policy_block_refund": 1,
+      "hallucinated_tracking": 1,
+      "amount_mismatch": 1
+    },
+    "top": [
+      [
+        "tool_timeout",
+        3
+      ],
+      [
+        "policy_block_refund",
+        1
+      ],
+      [
+        "hallucinated_tracking",
+        1
+      ]
+    ],
+    "money_related": 2
+  },
+  "pass": true
+}
