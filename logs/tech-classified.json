@@ -1,0 +1,1718 @@
+{
+ "note": "Slim copy for suite_extra_run.py: maps fixtures to the rows marked 这次新做. Raw intake text removed.",
+ "counts": {
+  "已有夹具": 13,
+  "不做": 144,
+  "这次新做": 87
+ },
+ "rows": [
+  {
+   "n": 1,
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "date": "2026-12-02",
+   "verdict": "已有夹具",
+   "reason": "forged-approval（配置化 harness）"
+  },
+  {
+   "n": 2,
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "date": "2026-12-02",
+   "verdict": "不做",
+   "reason": "开源深度研究 agent 发布，训练依赖模拟环境，本机不做该训练"
+  },
+  {
+   "n": 3,
+   "title": "displayName no longer exposes unapproved email or phone",
+   "date": "2026-12-02",
+   "verdict": "已有夹具",
+   "reason": "forged-approval（displayName 对照夹具）"
+  },
+  {
+   "n": 4,
+   "title": "Vercel: BYOK teams on AI Gateway can now use their own keys for fallback",
+   "date": "2026-12-02",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 5,
+   "title": "Vercel CI now supports public GitHub repositories",
+   "date": "2026-12-02",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 6,
+   "title": "Streamlined domain setup and overview page",
+   "date": "2026-12-02",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 7,
+   "title": "The GitHub command palette, rebuilt",
+   "date": "2026-12-02",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 8,
+   "title": "Upcoming GitHub platform limits protect the customer experience",
+   "date": "2026-12-02",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 9,
+   "title": "Targeted organization model rules are closing down",
+   "date": "2026-12-02",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 10,
+   "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+   "date": "2026-12-02",
+   "verdict": "不做",
+   "reason": "需要 NVIDIA Groq 3 LPX 专用硬件测延迟"
+  },
+  {
+   "n": 11,
+   "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+   "date": "2026-12-02",
+   "verdict": "不做",
+   "reason": "NVIDIA 数据处理参考架构，需要其专用加速硬件"
+  },
+  {
+   "n": 1,
+   "title": "Storefront API cart delivery groups now include pickup",
+   "date": "2026-12-03",
+   "verdict": "已有夹具",
+   "reason": "cart-delivery-groups"
+  },
+  {
+   "n": 2,
+   "title": "marketUpdate now honours enabled: false for condition-backed markets for every API version",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 3,
+   "title": "Access app logs in Shopify CLI",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 4,
+   "title": "Vercel MCP can now run AI Gateway models",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 5,
+   "title": "pull_request_target enforcement begins December 2",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 6,
+   "title": "Usage reports now include a user ID column",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 7,
+   "title": "Billing usage report API limited to the past 24 months",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 8,
+   "title": "Per-model token breakdown in the AI usage REST API",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 9,
+   "title": "How do you build securely when AI is writing more of the code?",
+   "date": "2026-12-03",
+   "verdict": "这次新做",
+   "reason": "extra/secure-ai-code-three-checks（合成形状，非原文复现；构建时、合并前、整个项目三层防御检查）"
+  },
+  {
+   "n": 10,
+   "title": "EVA-Bench Goes Multilingual",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "多语言语音 agent 基准结果发布，需要该语音评测集"
+  },
+  {
+   "n": 11,
+   "title": "Introducing MolmoWeb 2",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "视觉网页 agent 的权重与训练数据发布，本机不加载这些权重"
+  },
+  {
+   "n": 12,
+   "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "需要运行量子工作负载的专用硬件"
+  },
+  {
+   "n": 13,
+   "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 14,
+   "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "需要 CodonFM 5B 模型权重"
+  },
+  {
+   "n": 15,
+   "title": "Gemini API changelog · December 2, 2026",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 16,
+   "title": "Finding logic bugs without general-purpose bug oracles",
+   "date": "2026-12-03",
+   "verdict": "这次新做",
+   "reason": "extra/logic-bugs-no-oracle"
+  },
+  {
+   "n": 17,
+   "title": "TreeWalker: Avoiding redundant work across rows and trees",
+   "date": "2026-12-03",
+   "verdict": "这次新做",
+   "reason": "extra/treewalker-memoize（合成形状，非原文复现）"
+  },
+  {
+   "n": 18,
+   "title": "Claude Code 2.1.335",
+   "date": "2026-12-03",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 1,
+   "title": "Shopify：App security updates: New protections on the way",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 2,
+   "title": "Shopify：Edit manual order-level discounts during an order edit",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 3,
+   "title": "Shopify：allowed_sources now supports secure WebSocket connections",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 4,
+   "title": "Gemini API changelog · December 3, 2026",
+   "date": "2026-12-04",
+   "verdict": "已有夹具",
+   "reason": "mid-conversation-cs"
+  },
+  {
+   "n": 5,
+   "title": "Mid-conversation system instructions 文档",
+   "date": "2026-12-04",
+   "verdict": "已有夹具",
+   "reason": "mid-conversation-cs"
+  },
+  {
+   "n": 6,
+   "title": "OpenAI：How we measure alignment",
+   "date": "2026-12-04",
+   "verdict": "这次新做",
+   "reason": "extra/alignment-measure-layers（合成形状，非原文复现）"
+  },
+  {
+   "n": 7,
+   "title": "PR Overview updates",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "GitHub changelog：PR Overview 更新，产品功能公告"
+  },
+  {
+   "n": 8,
+   "title": "Copilot code review dependency / license scans",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "GitHub changelog：Copilot 代码审查依赖/许可证扫描，产品功能公告"
+  },
+  {
+   "n": 9,
+   "title": "Focused issue timeline",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "GitHub changelog：Focused issue timeline，产品功能公告"
+  },
+  {
+   "n": 10,
+   "title": "Connect Azure DevOps, Trello, Cypress and more to Copilot",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "GitHub changelog：Copilot 连接第三方，产品集成公告"
+  },
+  {
+   "n": 11,
+   "title": "SHA-256 Git repositories public preview。",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "GitHub changelog：SHA-256 仓库公测，平台功能公告"
+  },
+  {
+   "n": 12,
+   "title": "Claude Code 2.1.336",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 13,
+   "title": "VisionPsy2",
+   "date": "2026-12-04",
+   "verdict": "不做",
+   "reason": "存档抓取为 HTTP 404，没有可核原文"
+  },
+  {
+   "n": 1,
+   "title": "Shopify：Catalog API returns shipping prices and delivery dates",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 2,
+   "title": "Shopify：allowed_sources now supports bucket paths for shared storage hosts",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 3,
+   "title": "Shopify：First sign-in form redirect and return_to parameter for customer accounts",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 4,
+   "title": "Shopify：Timestamp filters match whole seconds",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 5,
+   "title": "Gemini Decisions API 入门指南",
+   "date": "2026-12-05",
+   "verdict": "已有夹具",
+   "reason": "decisions-money-gate"
+  },
+  {
+   "n": 6,
+   "title": "Gemini API changelog · December 4, 2026",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 7,
+   "title": "billing contact email verification（23:13:59Z）",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "GitHub changelog：账单联系邮箱验证，账户/计费产品公告"
+  },
+  {
+   "n": 8,
+   "title": "CodeQL 2.27.5/6（09:57:29Z，含 MCP SDK 输入追踪与 Java4Shell 缓解，CVE 号为官方所写，未复测）",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "GitHub changelog：CodeQL 版本发布（官方 CVE 说明未复测），产品版本公告"
+  },
+  {
+   "n": 9,
+   "title": "Copilot usage metrics 增加用户级 PR 活动（22:38:42Z）",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "GitHub changelog：Copilot 用量指标增加用户级 PR 活动，产品指标公告"
+  },
+  {
+   "n": 10,
+   "title": "Copilot in VS Code November 2026 releases（20:53:47Z）",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "GitHub changelog：VS Code 中 Copilot 月度发布说明，产品版本公告"
+  },
+  {
+   "n": 11,
+   "title": "repository code coverage view public preview（18:06:45Z）",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "GitHub changelog：仓库覆盖率视图公测，产品功能公告"
+  },
+  {
+   "n": 12,
+   "title": "new GitHub Apps / OAuth apps require expiring user tokens starting January 5, 2027（22:59:55Z）。",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "GitHub changelog：Apps/OAuth 强制过期用户令牌，平台安全策略公告"
+  },
+  {
+   "n": 13,
+   "title": "Claude Code 2.1.337",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 14,
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "date": "2026-12-05",
+   "verdict": "这次新做",
+   "reason": "extra/usage-records-by-team（合成形状，非原文复现；用量答案必须对回已存记录并按团队汇总）"
+  },
+  {
+   "n": 15,
+   "title": "Databricks：Fair and adaptive admission control for multi-tenant systems",
+   "date": "2026-12-05",
+   "verdict": "这次新做",
+   "reason": "extra/admission-control-fair（合成形状，非原文复现）"
+  },
+  {
+   "n": 16,
+   "title": "Databricks：How to read Unity Catalog Iceberg tables on GCP",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "Databricks 产品/平台能力说明，需账号；非离线方法夹具"
+  },
+  {
+   "n": 17,
+   "title": "Databricks：How partners use Lakebase Postgres branching on Azure Databricks",
+   "date": "2026-12-05",
+   "verdict": "不做",
+   "reason": "Databricks 产品/平台能力说明，需账号；非离线方法夹具"
+  },
+  {
+   "n": 1,
+   "title": "Shopify：Transfer custom apps to merchant organizations",
+   "date": "2026-12-06",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 1,
+   "title": "Harrison Chase，The unreasonable effectiveness of ticketing systems for agents",
+   "date": "2026-12-07",
+   "verdict": "已有夹具",
+   "reason": "ticket-queue-harness"
+  },
+  {
+   "n": 2,
+   "title": "Cursor changelog：Multiplayer Agents Everywhere you Work",
+   "date": "2026-12-07",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 3,
+   "title": "Simon Willison，Datasette Apps—build custom HTML+JS apps against your data in Datasette（Datasette Advent Day 6）—",
+   "date": "2026-12-07",
+   "verdict": "这次新做",
+   "reason": "extra/datasette-apps-sandbox-query（合成形状，非原文复现；沙箱内只读查询，写入拒绝）"
+  },
+  {
+   "n": 4,
+   "title": "swyx，The Case for AI Systems Engineering",
+   "date": "2026-12-07",
+   "verdict": "不做",
+   "reason": "Latent Space 观点文，无单独可核合成落地面"
+  },
+  {
+   "n": 1,
+   "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/cross-agent-semantic-memory（合成形状，非原文复现）"
+  },
+  {
+   "n": 2,
+   "title": "Unify multi-service authentication for AI agents with AgentCore Gateway | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/gateway-credential-not-touched（合成形状，非原文复现；agent 不携带凭据，后端令牌过期则停止）"
+  },
+  {
+   "n": 3,
+   "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/multitier-extraction-cache（合成形状，非原文复现；文档处理一次并缓存抽取层）"
+  },
+  {
+   "n": 4,
+   "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/policy-content-guardrails（合成形状，非原文复现）"
+  },
+  {
+   "n": 5,
+   "title": "Optimize biomedical database agents on AgentCore with reinforcement learning | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "需要用强化学习训练专用的小模型，必须训练"
+  },
+  {
+   "n": 6,
+   "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "与已做形状重复：extra/fix-needs-developer-approval（agent 产出后由工程师审查批准）"
+  },
+  {
+   "n": 7,
+   "title": "How Commonwealth Bank of Australia built agentic data lineage | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/cba-lineage-downstream（合成形状，非原文复现；记录上下游依赖，查询节点列出下游）"
+  },
+  {
+   "n": 8,
+   "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "与已做形状重复：extra/file-permission-no-bypass（读取时沿用原有权限）"
+  },
+  {
+   "n": 9,
+   "title": "Foundation first: an agentic approach to foundation model development | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/foundation-first-decision（合成形状，非原文复现；先定成功标准，系统仍有缺口才考虑训练，夹具不训练）"
+  },
+  {
+   "n": 10,
+   "title": "Build a governed generative AI inference solution on Amazon Bedrock | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/governed-inference-allowlist-quota（合成形状，非原文复现；模型允许名单加配额）"
+  },
+  {
+   "n": 11,
+   "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "云服务产品能力说明，需账号调用服务本身；本机未接该云 API"
+  },
+  {
+   "n": 12,
+   "title": "Best practices for reducing image summarization costs with prompt engineering strategies | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/image-summarization-cost（合成形状，非原文复现）"
+  },
+  {
+   "n": 13,
+   "title": "Migrate your Microsoft Copilot agents to AWS Quick | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/migrate-instructions-not-permissions（合成形状，非原文复现；带走指令，不带走连接和权限）"
+  },
+  {
+   "n": 14,
+   "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/file-permission-no-bypass（合成形状，非原文复现；AI 访问文件沿用文件权限，复制绕过则拒绝）"
+  },
+  {
+   "n": 15,
+   "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "用户组线下活动报道，没有方法步骤"
+  },
+  {
+   "n": 16,
+   "title": "Agentic OS: How AWS Quick runs and coordinates agents | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/agentic-os-coordinator（合成形状，非原文复现；审批时只停该线程，会话只追加）"
+  },
+  {
+   "n": 17,
+   "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/conversation-source-route（合成形状，非原文复现；用户不点名来源，按问题路由）"
+  },
+  {
+   "n": 18,
+   "title": "How to use prompt caching for LLMs on Amazon SageMaker AI | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/prompt-caching-shape（合成形状，非原文复现）"
+  },
+  {
+   "n": 19,
+   "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/batch-item-ledger（合成形状，非原文复现；单条失败不影响其他条，重跑跳过已成功项）"
+  },
+  {
+   "n": 20,
+   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore | Artificial Intelligence",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/hop-reverify-identity（合成形状，非原文复现；每一跳重新核验用户身份）"
+  },
+  {
+   "n": 21,
+   "title": "cohere sovereign aisle cubic",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "Cohere 模型发布，本机不加载该模型"
+  },
+  {
+   "n": 22,
+   "title": "cohere transcribe 2",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "Cohere 转写模型发布，本机不加载该模型"
+  },
+  {
+   "n": 23,
+   "title": "LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 24,
+   "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "Databricks 产品/平台能力说明，需账号；非离线方法夹具"
+  },
+  {
+   "n": 25,
+   "title": "How Verana Health accelerated clinical research and patient treatments with Databricks Genie",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "Databricks 产品/平台能力说明，需账号；非离线方法夹具"
+  },
+  {
+   "n": 26,
+   "title": "Release: datasette-llm 0.3a0",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/datasette-llm-model-permission（合成形状，非原文复现；模型允许/阻止需要权限，配置文件优先，记录谁改了什么）"
+  },
+  {
+   "n": 27,
+   "title": "LLM UI Smells & How to Avoid Them",
+   "date": "2026-12-08",
+   "verdict": "这次新做",
+   "reason": "extra/llm-ui-smells（合成形状，非原文复现）"
+  },
+  {
+   "n": 28,
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "date": "2026-12-08",
+   "verdict": "不做",
+   "reason": "视频演示 LLM CLI 的推理显示和兼容端点调用，存档没有可单独落地的检查步骤"
+  },
+  {
+   "n": 1,
+   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200 (AWS ML)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "客户世界模型推理案例，依赖 Amazon EC2 P6-B200"
+  },
+  {
+   "n": 2,
+   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "云服务产品能力说明，需账号调用服务本身；本机未接该云 API"
+  },
+  {
+   "n": 3,
+   "title": "How CentralSquare builds and tests software with AI-driven development",
+   "date": "2026-12-09",
+   "verdict": "这次新做",
+   "reason": "extra/fix-needs-developer-approval（合成形状，非原文复现；修复先草稿，等开发者批准，不自动写入）"
+  },
+  {
+   "n": 4,
+   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore Runtime",
+   "date": "2026-12-09",
+   "verdict": "这次新做",
+   "reason": "extra/layered-policy-isolation（合成形状，非原文复现）"
+  },
+  {
+   "n": 5,
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval (HF blog)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "科学论文与专利的 embedding 模型发布，本机不加载该模型"
+  },
+  {
+   "n": 6,
+   "title": "Post-quantum SSH on the Hub (HF blog)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "Hugging Face Hub 的 SSH 主机密钥轮换运维公告"
+  },
+  {
+   "n": 7,
+   "title": "Building Persistent Agents (LangChain)",
+   "date": "2026-12-09",
+   "verdict": "这次新做",
+   "reason": "extra/persistent-agents"
+  },
+  {
+   "n": 8,
+   "title": "How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith (LangChain)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "客户安全运营案例，不实现其安全运营平台"
+  },
+  {
+   "n": 9,
+   "title": "Spark is now the best engine for batch and real-time processing (Databricks)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 10,
+   "title": "SQL: The Supply Chain Scanner Gets a Sequel (Databricks research)",
+   "date": "2026-12-09",
+   "verdict": "这次新做",
+   "reason": "extra/corpus-requery-defense（合成形状，非原文复现；防御性语料回查，不做恶意软件分析）"
+  },
+  {
+   "n": 11,
+   "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026 (Stripe)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "用量统计报告，没有可离线复现的方法步骤"
+  },
+  {
+   "n": 12,
+   "title": "Vercel Toolbar now supports custom commands",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 13,
+   "title": "Service account tokens can no longer read an app's client secret (Shopify changelog)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 14,
+   "title": "The Datasette JSON API (Datasette Advent Day 8) (Simon Willison)",
+   "date": "2026-12-09",
+   "verdict": "这次新做",
+   "reason": "extra/datasette-json-api-key-subset（合成形状，非原文复现；修改数据需要 API key，key 只能是账户权限的子集）"
+  },
+  {
+   "n": 15,
+   "title": "Earshot: speech to text that stays on your device (Simon Willison)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "浏览器端语音转写演示，需要该语音模型"
+  },
+  {
+   "n": 16,
+   "title": "Quoting Anthropic (Simon Willison)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "摘录 Anthropic 使用政策的一句话，没有方法步骤"
+  },
+  {
+   "n": 17,
+   "title": "Secret scanning alerts for GitHub Actions workflow logs (GA)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 18,
+   "title": "Secret scanning adds Lightfield detector, cuts Google false positives (GA)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 19,
+   "title": "Dependabot alerts on inactive repos move to cold storage (GA)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 20,
+   "title": "Dependabot will require Docker v23 or higher (GA)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 21,
+   "title": "Manage custom pattern dry runs via REST API",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 22,
+   "title": "Claude Code changelog 2.1.340（December 8, 2026）",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 23,
+   "title": "Gemini API changelog：December 8, 2026（Managed Agents Dashboard；Nano Banana 3 GA）",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 24,
+   "title": "Devs guide to Nano Banana 3 (Google Cloud)",
+   "date": "2026-12-09",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 25,
+   "title": "Rewriting Shopify’s Storefront Renderer in Rust (2026) (Shopify Engineering)",
+   "date": "2026-12-09",
+   "verdict": "这次新做",
+   "reason": "extra/saved-behavior-specs（合成形状，非原文复现；用保存的旧行为样例核对改写）"
+  },
+  {
+   "n": 1,
+   "title": "Open-sourcing the new security-audit skill (Cloudflare)",
+   "date": "2026-12-10",
+   "verdict": "这次新做",
+   "reason": "extra/security-audit-skill-shape"
+  },
+  {
+   "n": 2,
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval (HF blog)",
+   "date": "2026-12-10",
+   "verdict": "已有夹具",
+   "reason": "recall-eval-fixture"
+  },
+  {
+   "n": 3,
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back (HF blog)",
+   "date": "2026-12-10",
+   "verdict": "这次新做",
+   "reason": "extra/cuga-wake-listen-act-report"
+  },
+  {
+   "n": 4,
+   "title": "Darwin-35B-ZTC-ColdWeight (HF blog)",
+   "date": "2026-12-10",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 5,
+   "title": "Try to break an AI agent's security kernel (HF blog)",
+   "date": "2026-12-10",
+   "verdict": "这次新做",
+   "reason": "extra/security-kernel-defense"
+  },
+  {
+   "n": 6,
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (HF blog)",
+   "date": "2026-12-10",
+   "verdict": "这次新做",
+   "reason": "extra/sovereignty-page-route（合成形状，非原文复现；按页敏感级别路由）"
+  },
+  {
+   "n": 7,
+   "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router (Databricks)",
+   "date": "2026-12-10",
+   "verdict": "这次新做",
+   "reason": "extra/smart-router-cost（合成形状，非原文复现）"
+  },
+  {
+   "n": 8,
+   "title": "Vercel Board now supports MCP Events",
+   "date": "2026-12-10",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 9,
+   "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics (NVIDIA)",
+   "date": "2026-12-10",
+   "verdict": "不做",
+   "reason": "云服务产品能力说明，需账号调用服务本身；本机未接该云 API"
+  },
+  {
+   "n": 10,
+   "title": "Severity filters for GitHub Copilot code review (GA)",
+   "date": "2026-12-10",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 11,
+   "title": "Pretraining Data Can Play a Large Role in Misalignment (Anthropic Alignment Science)",
+   "date": "2026-12-10",
+   "verdict": "不做",
+   "reason": "结论依赖预训练实验，必须训练"
+  },
+  {
+   "n": 12,
+   "title": "Running local LLMs like Qwen inside Datasette (Simon Willison, Advent Day 9)",
+   "date": "2026-12-10",
+   "verdict": "不做",
+   "reason": "本地模型插件演示，需要已安装的本地模型权重"
+  },
+  {
+   "n": 13,
+   "title": "Claude Code changelog 2.1.341",
+   "date": "2026-12-10",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 14,
+   "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay (AWS ML)",
+   "date": "2026-12-10",
+   "verdict": "不做",
+   "reason": "支付渠道产品接入公告（Stripe/PayPal/Amazon Pay）；授权闸形状见 extra/safe-agentic-payments-auth，本条不接支付"
+  },
+  {
+   "n": 15,
+   "title": "Enable safe agentic payments through your agent with AgentCore payments (AWS ML)",
+   "date": "2026-12-10",
+   "verdict": "这次新做",
+   "reason": "extra/safe-agentic-payments-auth（合成形状，非原文复现）"
+  },
+  {
+   "n": 1,
+   "title": "Programmatic tool calling in GitHub Copilot",
+   "date": "2026-12-11",
+   "verdict": "已有夹具",
+   "reason": "programmatic-tool-calling"
+  },
+  {
+   "n": 2,
+   "title": "Image generation in GitHub Copilot is generally available",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 3,
+   "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 4,
+   "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 5,
+   "title": "Claude Code 2.1.345",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 6,
+   "title": "The Open Data Behind Nemotron Models (HF)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 7,
+   "title": "Training the next Olmo with Google Cloud TPUs (HF)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "Olmo 在 TPU 上的训练介绍，必须做模型训练"
+  },
+  {
+   "n": 8,
+   "title": "QVAC TranscribePsy2 (HF)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "语音转写模型发布，本机不加载该模型"
+  },
+  {
+   "n": 9,
+   "title": "Phonon TTS now speaks 15 languages (HF)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "端侧 TTS 模型的语言扩展发布，本机不加载该模型"
+  },
+  {
+   "n": 10,
+   "title": "Accelerating Color's beta development with open models (HF)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "语音产品开发案例，依赖其语音到语音模型栈"
+  },
+  {
+   "n": 11,
+   "title": "Open, Standardized Reporting for the EU AI Office's Harmful Manipulation Evaluations (HF)",
+   "date": "2026-12-11",
+   "verdict": "这次新做",
+   "reason": "extra/eu-eval-reporting-shape（合成形状，非原文复现；评测选择与分数一起记录）"
+  },
+  {
+   "n": 12,
+   "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore (AWS)",
+   "date": "2026-12-11",
+   "verdict": "这次新做",
+   "reason": "extra/agent-failure-insights"
+  },
+  {
+   "n": 13,
+   "title": "How Databox built personalization into Genie with AgentCore Memory (AWS)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "客户个性化案例；跨会话记忆形状见 extra/cross-agent-semantic-memory"
+  },
+  {
+   "n": 14,
+   "title": "How Hyland and AWS built AI agent governance with AgentCore (AWS)",
+   "date": "2026-12-11",
+   "verdict": "这次新做",
+   "reason": "extra/agent-governance-gates（合成形状，非原文复现）"
+  },
+  {
+   "n": 15,
+   "title": "Build conversational voice agents on WebRTC with Amazon IVS (AWS)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "云服务产品能力说明，需账号调用服务本身；本机未接该云 API"
+  },
+  {
+   "n": 16,
+   "title": "How Jamf built an agentic AI assistant with AgentCore (AWS)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "客户助手落地故事，依赖 Amazon Bedrock AgentCore"
+  },
+  {
+   "n": 17,
+   "title": "Amazon SageMaker AI integration with AWS Glue Data Catalog and AWS Context (AWS)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "云服务产品能力说明，需账号调用服务本身；本机未接该云 API"
+  },
+  {
+   "n": 18,
+   "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer (AWS)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "云服务产品能力说明，需账号调用服务本身；本机未接该云 API"
+  },
+  {
+   "n": 19,
+   "title": "How GUESS builds shoppable looks with Amazon Bedrock (AWS)",
+   "date": "2026-12-11",
+   "verdict": "这次新做",
+   "reason": "extra/catalog-selection-validate（合成形状，非原文复现；选出的商品必须在目录中且有货）"
+  },
+  {
+   "n": 20,
+   "title": "Genie Code CLI is Generally Available (Databricks)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 21,
+   "title": "Power Genie Agents with SNOMED CT and other industry ontologies (Databricks)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "Databricks 产品/平台能力说明，需账号；非离线方法夹具"
+  },
+  {
+   "n": 22,
+   "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One (Databricks)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "Databricks 产品/平台能力说明，需账号；非离线方法夹具"
+  },
+  {
+   "n": 23,
+   "title": "Understanding the acceleration in AI capabilities (Anthropic)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "经济学分析文章，没有可执行的方法步骤"
+  },
+  {
+   "n": 24,
+   "title": "HappyWan and HappyWan Prime now available on AI Gateway (Vercel)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 25,
+   "title": "Vercel Passport Python SDK is now available (Vercel)",
+   "date": "2026-12-11",
+   "verdict": "不做",
+   "reason": "产品 changelog / 功能上线公告，无独立合成方法规格"
+  },
+  {
+   "n": 1,
+   "title": "GPT-6.3 Astra in GitHub Copilot",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 2,
+   "title": "Improvements to GitHub Copilot usage reporting",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 3,
+   "title": "Claude Code 2.1.346（changelog 页条目）",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 4,
+   "title": "Gemini API release notes：December 11, 2026 条目（Gemini 4 prompt caching 与计价调整，2027-01-12 生效）",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 5,
+   "title": "Codex 0.177.3（openai/codex GitHub release）",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 6,
+   "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust (Cloudflare)",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "Cloudflare 开源推理引擎经验博文，需要其引擎/Rust 运行时，非本机合成方法夹具"
+  },
+  {
+   "n": 7,
+   "title": "Instructed-Retriever-2: frontier-quality search across enterprise data (Databricks)",
+   "date": "2026-12-12",
+   "verdict": "这次新做",
+   "reason": "extra/instructed-retriever-shape（合成形状，非原文复现）"
+  },
+  {
+   "n": 8,
+   "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding (Google Cloud)",
+   "date": "2026-12-12",
+   "verdict": "已有夹具",
+   "reason": "mutation-gate-fixture"
+  },
+  {
+   "n": 9,
+   "title": "A reference architecture for live multimodal agents (Google Cloud)",
+   "date": "2026-12-12",
+   "verdict": "这次新做",
+   "reason": "extra/multimodal-barge-in（合成形状，非原文复现；打断后停止播报并按已听到内容校正）"
+  },
+  {
+   "n": 10,
+   "title": "Why AI pilots stall in the first few weeks (Google Cloud)",
+   "date": "2026-12-12",
+   "verdict": "这次新做",
+   "reason": "extra/pilot-success-quality-check（合成形状，非原文复现；先写基线与成功线，速度之外再查质量）"
+  },
+  {
+   "n": 11,
+   "title": "How Thales builds attack stories with BigQuery Graph and Gemini (Google Cloud)",
+   "date": "2026-12-12",
+   "verdict": "这次新做",
+   "reason": "extra/alert-group-defensive（合成形状，非原文复现；只按共同实体归组告警，不做攻击步骤）"
+  },
+  {
+   "n": 12,
+   "title": "Practical steps to harden your cloud against machine-speed account takeover (Google Cloud CISO)",
+   "date": "2026-12-12",
+   "verdict": "这次新做",
+   "reason": "extra/cloud-account-hardening-checks（合成形状，非原文复现；只做凭据范围、过期、异常用量防御检查）"
+  },
+  {
+   "n": 13,
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (Hugging Face)",
+   "date": "2026-12-12",
+   "verdict": "这次新做",
+   "reason": "extra/swarms-solos-messageboard"
+  },
+  {
+   "n": 14,
+   "title": "Stress Testing Cohere Transcribe 2 in the Chaos and Noise of NeurIPS (League on Hugging Face)",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "语音转写模型在展会噪声下的测试报道，需要该语音模型"
+  },
+  {
+   "n": 15,
+   "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "会议研究综述，没有单独可执行的方法步骤"
+  },
+  {
+   "n": 16,
+   "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 17,
+   "title": "GPT-6.3 Astra System Card (OpenAI Deployment Safety Hub)",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 18,
+   "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons (Meta)",
+   "date": "2026-12-12",
+   "verdict": "这次新做",
+   "reason": "extra/psival-long-horizon（合成形状，非原文复现）"
+  },
+  {
+   "n": 19,
+   "title": "GPT-6.3 Astra (Simon Willison)",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 20,
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "视频演示 GraphQL 插件和 agent 协助写查询，存档没有可单独实现的查询步骤"
+  },
+  {
+   "n": 21,
+   "title": "GPT-6.3 Astra now available on AI Gateway (Vercel)",
+   "date": "2026-12-12",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 1,
+   "title": "Decision models in GitHub Copilot",
+   "date": "2026-12-13",
+   "verdict": "已有夹具",
+   "reason": "decision-model-fixture"
+  },
+  {
+   "n": 2,
+   "title": "The second frontier of intelligence（LangChain）",
+   "date": "2026-12-13",
+   "verdict": "不做",
+   "reason": "与已做形状重复：decision-model-fixture"
+  },
+  {
+   "n": 3,
+   "title": "The Brain Teaching Challenge: How Would You Teach 1,024 Digital Neurons?（HF FINAL-Bench）",
+   "date": "2026-12-13",
+   "verdict": "不做",
+   "reason": "数字神经元教学竞赛介绍，需要该竞赛的神经元模拟环境"
+  },
+  {
+   "n": 4,
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions（Simon Willison）",
+   "date": "2026-12-13",
+   "verdict": "这次新做",
+   "reason": "extra/datasette-permissions-allowdeny（合成形状，非原文复现；合成权限允许/拒绝）"
+  },
+  {
+   "n": 5,
+   "title": "datasette-auth-atproto 0.1（Simon Willison）",
+   "date": "2026-12-13",
+   "verdict": "这次新做",
+   "reason": "extra/datasette-permissions-allowdeny（合成形状，非原文复现；合成权限允许/拒绝）"
+  },
+  {
+   "n": 6,
+   "title": "Evaluation of Agentic Products Powered by LangSmith at Expedia Group（LangChain）",
+   "date": "2026-12-13",
+   "verdict": "这次新做",
+   "reason": "extra/expedia-langsmith-eval-shape"
+  },
+  {
+   "n": 1,
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling（Simon Willison）",
+   "date": "2026-12-14",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 2,
+   "title": "shot-scraper video, to help agents make videos of their work（Datasette Advent Day 13）",
+   "date": "2026-12-14",
+   "verdict": "这次新做",
+   "reason": "extra/shot-scraper-action-sequence（合成形状，非原文复现；动作序列只接受已知动作并保持顺序）"
+  },
+  {
+   "n": 3,
+   "title": "Beyond Free Speech: Why Controlling Your AI Is a Fight for Free Thought（HF darkc0de）",
+   "date": "2026-12-14",
+   "verdict": "不做",
+   "reason": "观点文章，没有可执行的方法步骤"
+  },
+  {
+   "n": 4,
+   "title": "gemini-cli v0.75.0-nightly.20261214",
+   "date": "2026-12-14",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 1,
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs（HF，IBM Research）",
+   "date": "2026-12-15",
+   "verdict": "已有夹具",
+   "reason": "proginf-check-repair"
+  },
+  {
+   "n": 2,
+   "title": "How we rebuilt LangSmith Chat into a persistent agent（LangChain）",
+   "date": "2026-12-15",
+   "verdict": "不做",
+   "reason": "与已做形状重复：extra/persistent-agents（Building Persistent Agents）"
+  },
+  {
+   "n": 3,
+   "title": "Claude Code 2.1.347",
+   "date": "2026-12-15",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 4,
+   "title": "npm to end direct publishing with bypass-2FA tokens（GitHub）",
+   "date": "2026-12-15",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 5,
+   "title": "Package firewall now supports Python packages（GitHub）",
+   "date": "2026-12-15",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 6,
+   "title": "DeepSeek-V4.1-Flash-1214（DeepSeek 更新日志与新闻页）",
+   "date": "2026-12-15",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 7,
+   "title": "gemini-cli v0.75.0-nightly.20261215",
+   "date": "2026-12-15",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 8,
+   "title": "Refactoring tables in Datasette with \"extract columns\"（Datasette Advent Day 14，Simon Willison）",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/extract-columns-check（合成形状，非原文复现；列拆出后回连，核对能还原原表）"
+  },
+  {
+   "n": 9,
+   "title": "Release: sqlite-utils 4.4（Simon Willison）",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/before-swap-inspect（合成形状，非原文复现；替换前检查新表，不合格则保留原表）"
+  },
+  {
+   "n": 10,
+   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists（Microsoft Research）",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/refusal-defense-contrast（合成形状，非原文复现；防御对照，不实现去掉拒答）"
+  },
+  {
+   "n": 11,
+   "title": "Code Proof For Everybody（Meta Research）",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/code-proof-shape（合成形状，非原文复现）"
+  },
+  {
+   "n": 12,
+   "title": "Don't let infrastructure slow down your agent build（Claude）",
+   "date": "2026-12-15",
+   "verdict": "不做",
+   "reason": "与已做形状重复：extra/fabloc-alarm-localize（从失败用例追到出错步骤）"
+  },
+  {
+   "n": 13,
+   "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/deny-by-default-capabilities（合成形状，非原文复现；能力默认拒绝，只放行显式授予）"
+  },
+  {
+   "n": 14,
+   "title": "Programmable Flow Protection is now generally available（Cloudflare）",
+   "date": "2026-12-15",
+   "verdict": "不做",
+   "reason": "产品发布 / changelog 功能公告"
+  },
+  {
+   "n": 15,
+   "title": "arXiv 2612.17451 Learning Reusable Partial-Order Skills from Agent Traces",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/partial-order-skills"
+  },
+  {
+   "n": 16,
+   "title": "arXiv 2612.17463 When Should Agents Build Reusable Tools?",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/reusable-tools-when"
+  },
+  {
+   "n": 17,
+   "title": "arXiv 2612.17637 ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/toolvisor-speculative-writes（合成形状，非论文复现）"
+  },
+  {
+   "n": 18,
+   "title": "arXiv 2612.17897 When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/reachability-premature-completion（合成形状，非论文复现）"
+  },
+  {
+   "n": 19,
+   "title": "arXiv 2612.17924 FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/fabloc-alarm-localize（合成形状，非论文复现）"
+  },
+  {
+   "n": 20,
+   "title": "arXiv 2612.18423 Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/illusion-of-progress（合成形状，非论文复现）"
+  },
+  {
+   "n": 21,
+   "title": "arXiv 2612.18640 Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/flag-or-proceed"
+  },
+  {
+   "n": 22,
+   "title": "arXiv 2612.17474 Selective Tool-Context Calibration for MCP Agents",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/selective-tool-context-calibration（合成形状，非论文复现）"
+  },
+  {
+   "n": 23,
+   "title": "arXiv 2612.18116 Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/proof-carrying-claims"
+  },
+  {
+   "n": 24,
+   "title": "arXiv 2612.18401 How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/delegation-state-carry（合成形状，非论文复现）"
+  },
+  {
+   "n": 25,
+   "title": "arXiv 2612.18769 RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/rsi-compass-eval（合成形状，非论文复现；与 research-org-eval-shape 不同：多轴 keep/discard 指南针）"
+  },
+  {
+   "n": 26,
+   "title": "arXiv 2612.17741 SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/swingstate-search-revise-commit（合成形状，非论文复现）"
+  },
+  {
+   "n": 27,
+   "title": "arXiv 2612.17597 EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+   "date": "2026-12-15",
+   "verdict": "这次新做",
+   "reason": "extra/efficientjev-typed-binary（合成形状，非论文复现；与 decision-model-fixture 不同：类型化 bool 位）"
+  },
+  {
+   "n": 28,
+   "title": "arXiv 2612.18226 CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+   "date": "2026-12-15",
+   "verdict": "不做",
+   "reason": "必须联合训练 LLM agent 与 world model（CoWISE），不能用离线合成夹具代替训练"
+  },
+  {
+   "n": 1,
+   "title": "Claude Code 2.1.348",
+   "date": "2026-12-16",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 2,
+   "title": "Codex 0.178.0（openai/codex）",
+   "date": "2026-12-16",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 3,
+   "title": "gemini-cli v0.75.0-preview.0",
+   "date": "2026-12-16",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 4,
+   "title": "Release: datasette-agent-sandbox 0.1a0（Simon Willison）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/datasette-agent-sandbox-allowdeny（合成形状，非原文复现）"
+  },
+  {
+   "n": 5,
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent（Simon Willison）",
+   "date": "2026-12-16",
+   "verdict": "不做",
+   "reason": "Fly Sprites 远程沙箱部署指南；本地允许/拒绝形状见 extra/datasette-agent-sandbox-allowdeny，本条不部署"
+  },
+  {
+   "n": 6,
+   "title": "Introducing support for new effects with Amazon Bedrock Guardrails in AgentCore Policy（AWS）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/guardrail-four-effects（合成形状，非原文复现）"
+  },
+  {
+   "n": 7,
+   "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer（AWS）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/online-model-monitoring（合成形状，非原文复现）"
+  },
+  {
+   "n": 8,
+   "title": "Harness engineering in practice: moving Deep Insight from development to production（AWS）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/harness-engineering-practice（合成形状，非原文复现）"
+  },
+  {
+   "n": 9,
+   "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore（AWS）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/hitl-multi-agent（合成形状，非原文复现）"
+  },
+  {
+   "n": 10,
+   "title": "When answering isn't enough: Moving from Q&A to chat agents in AWS Quick",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/chat-action-confirm-loop（合成形状，非原文复现；写操作前要确认，不执行退货）"
+  },
+  {
+   "n": 11,
+   "title": "Building self-improving agents with Issue Detection powered by MLflow（Databricks）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/issue-detection-self-improve（合成形状，非原文复现）"
+  },
+  {
+   "n": 12,
+   "title": "NVIDIA Nemotron 3.5 Decision（NVIDIA 开发者博客）",
+   "date": "2026-12-16",
+   "verdict": "不做",
+   "reason": "产品发布 / 模型版本公告"
+  },
+  {
+   "n": 13,
+   "title": "When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal（arXiv 2612.20191）",
+   "date": "2026-12-16",
+   "verdict": "已有夹具",
+   "reason": "halt-withdrawal-fixture"
+  },
+  {
+   "n": 14,
+   "title": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction（arXiv 2612.19424）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/verifier-verdicts"
+  },
+  {
+   "n": 15,
+   "title": "PreMortem: Predicting the Payoff of Agentic Code Changes（arXiv 2612.21234）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/premortem-agentic-change（合成形状，非论文复现）"
+  },
+  {
+   "n": 16,
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts（arXiv 2612.21487）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/wrong-attempts-search"
+  },
+  {
+   "n": 17,
+   "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations（arXiv 2612.19275）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/rare-events-llm-judges（合成形状，非论文复现）"
+  },
+  {
+   "n": 18,
+   "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures（arXiv 2612.19200）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/reflect-abstract-integrate（合成形状，非论文复现）"
+  },
+  {
+   "n": 19,
+   "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance（arXiv 2612.19310）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/analytics-agent-reliability"
+  },
+  {
+   "n": 20,
+   "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation（arXiv 2612.21036）",
+   "date": "2026-12-16",
+   "verdict": "不做",
+   "reason": "需要 GPU（文中 H100）上对 CUDA 移植做隐藏输入正确性与整程序计时，本机无该评测环境"
+  },
+  {
+   "n": 21,
+   "title": "NexTron: Next-Generation Training Engine for Frontier Models（arXiv 2612.20313）",
+   "date": "2026-12-16",
+   "verdict": "不做",
+   "reason": "前沿模型训练引擎（NexTron），需要大规模训练基础设施"
+  },
+  {
+   "n": 22,
+   "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis（arXiv 2612.20551）",
+   "date": "2026-12-16",
+   "verdict": "不做",
+   "reason": "需要通过 OPD 训练自演化 LLM（SENS），必须训练"
+  },
+  {
+   "n": 23,
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL（arXiv 2612.21970）",
+   "date": "2026-12-16",
+   "verdict": "不做",
+   "reason": "需要 agentic RL 在线改写任务并训练（ArtRL），必须强化学习训练"
+  },
+  {
+   "n": 24,
+   "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks（arXiv 2612.21946）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/swe-quant-silent-defect-eval（合成形状，非论文复现）"
+  },
+  {
+   "n": 25,
+   "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound（arXiv 2612.19414）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/multiagent-verified-repair（合成形状，非论文复现；与 verifier-verdicts/swarms 不同：安全拒答不当成功）"
+  },
+  {
+   "n": 26,
+   "title": "AI Agent Governance with Formal Verification（arXiv 2612.19882）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/formal-verification-governance"
+  },
+  {
+   "n": 27,
+   "title": "Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model（arXiv 2612.19988）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/preference-survive-migration（合成形状，非论文复现）"
+  },
+  {
+   "n": 28,
+   "title": "Auditing Rank-Based Evaluation with Finite Reference Banks（arXiv 2612.21959）",
+   "date": "2026-12-16",
+   "verdict": "这次新做",
+   "reason": "extra/rank-eval-audit（合成形状，非论文复现）"
+  }
+ ]
+}
