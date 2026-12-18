@@ -1,0 +1,21 @@
+{
+  "later_review": [
+    {
+      "id": "pkg-b",
+      "name": "refund-draft",
+      "flag": "needs_human_review",
+      "seen": "2026-12-08"
+    }
+  ],
+  "order": [
+    {
+      "id": "A-1042",
+      "name": "order-record",
+      "flag": "clean",
+      "amount_usd": 40,
+      "seen": "2026-12-09"
+    }
+  ],
+  "pass": true,
+  "note": "defensive re-query shape only; no malware analysis"
+}
