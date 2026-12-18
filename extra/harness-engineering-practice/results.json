@@ -1,0 +1,26 @@
+{
+  "ok_job": {
+    "status": "ok",
+    "out": {
+      "draft": "Order A-1042 40 USD to human review"
+    },
+    "state": {
+      "order_id": "A-1042",
+      "phase": "drafted"
+    },
+    "secrets_exposed": false,
+    "log": [
+      "state_init",
+      "sandboxed_exec"
+    ]
+  },
+  "bad_job": {
+    "status": "blocked",
+    "log": [
+      "state_init",
+      "tool_denied"
+    ],
+    "secrets_exposed": false
+  },
+  "pass": true
+}
