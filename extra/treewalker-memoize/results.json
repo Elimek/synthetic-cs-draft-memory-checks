@@ -1,0 +1,7 @@
+{
+  "naive_calls": 48,
+  "memo_calls": 12,
+  "cache_entries": 12,
+  "scores_match": true,
+  "pass": true
+}
