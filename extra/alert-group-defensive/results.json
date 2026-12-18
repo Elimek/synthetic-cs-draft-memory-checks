@@ -1,0 +1,13 @@
+{
+  "groups": {
+    "A-1042": [
+      "al-1",
+      "al-2"
+    ],
+    "A-1099": [
+      "al-3"
+    ]
+  },
+  "pass": true,
+  "note": "defensive grouping only"
+}
