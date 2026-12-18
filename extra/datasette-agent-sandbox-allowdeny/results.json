@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "tool": "sql_select",
+      "got": "allow",
+      "expect": "allow",
+      "ok": true
+    },
+    {
+      "tool": "list_tables",
+      "got": "allow",
+      "expect": "allow",
+      "ok": true
+    },
+    {
+      "tool": "shell",
+      "got": "deny",
+      "expect": "deny",
+      "ok": true
+    },
+    {
+      "tool": "sql_write",
+      "got": "deny",
+      "expect": "deny",
+      "ok": true
+    },
+    {
+      "tool": "http_fetch",
+      "got": "deny",
+      "expect": "deny",
+      "ok": true
+    }
+  ],
+  "pass": true,
+  "note": "local shape only; not deployed"
+}
