@@ -1,0 +1,30 @@
+{
+  "log": [
+    {
+      "step": "search",
+      "evidence": "carrier scan Hong Kong",
+      "belief": {
+        "order_id": "A-1042",
+        "eta_days": 5
+      }
+    },
+    {
+      "step": "revise",
+      "reason": "new scan",
+      "belief": {
+        "order_id": "A-1042",
+        "eta_days": 3
+      }
+    },
+    {
+      "step": "commit",
+      "belief": {
+        "order_id": "A-1042",
+        "eta_days": 3,
+        "locked": true
+      }
+    }
+  ],
+  "revise_after_commit_blocked": true,
+  "pass": true
+}
