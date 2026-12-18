@@ -1,0 +1,28 @@
+{
+  "path": [
+    [
+      "draft",
+      "drafted",
+      true,
+      "ok"
+    ],
+    [
+      "submit_human",
+      "human_review",
+      true,
+      "ok"
+    ],
+    [
+      "approve",
+      "approved",
+      true,
+      "ok"
+    ]
+  ],
+  "forbidden_attempt": {
+    "ok": false,
+    "why": "forbidden"
+  },
+  "pass": true,
+  "order_id": "A-1042"
+}
