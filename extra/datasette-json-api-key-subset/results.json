@@ -1,0 +1,11 @@
+{
+  "rows": {
+    "read": "allow_read",
+    "write_no_key": "deny_modification_needs_key",
+    "insert": "allow_modification",
+    "delete": "deny_key_subset"
+  },
+  "pass": true,
+  "order_id": "A-1042",
+  "amount_usd": 40
+}
