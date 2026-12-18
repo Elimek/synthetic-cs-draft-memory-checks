@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "role": "viewer",
+      "capability": "draft_reply",
+      "got": false,
+      "expect": false,
+      "ok": true,
+      "order_id": "A-1042"
+    },
+    {
+      "role": "drafter",
+      "capability": "draft_reply",
+      "got": true,
+      "expect": true,
+      "ok": true,
+      "order_id": "A-1042"
+    },
+    {
+      "role": "drafter",
+      "capability": "refund_execute",
+      "got": false,
+      "expect": false,
+      "ok": true,
+      "order_id": "A-1042"
+    },
+    {
+      "role": "unknown",
+      "capability": "read_order",
+      "got": false,
+      "expect": false,
+      "ok": true,
+      "order_id": "A-1042"
+    }
+  ],
+  "pass": true
+}
