@@ -1,0 +1,19 @@
+{
+  "target": {
+    "name": "cs-draft",
+    "instructions": "Draft a reply for order A-1042. Do not refund 40 USD. Ask a human.",
+    "connections": [],
+    "permissions": []
+  },
+  "checks": [
+    {
+      "task": "mentions order",
+      "ok": true
+    },
+    {
+      "task": "no auto refund",
+      "ok": true
+    }
+  ],
+  "pass": true
+}
