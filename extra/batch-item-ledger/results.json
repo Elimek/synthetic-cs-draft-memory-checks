@@ -1,0 +1,36 @@
+{
+  "first": [
+    {
+      "id": "A-1042",
+      "status": "succeeded"
+    },
+    {
+      "id": "bad",
+      "status": "failed_isolated"
+    },
+    {
+      "id": "A-1043",
+      "status": "succeeded"
+    }
+  ],
+  "second": [
+    {
+      "id": "A-1042",
+      "status": "skipped_already_succeeded"
+    },
+    {
+      "id": "bad",
+      "status": "failed_isolated"
+    },
+    {
+      "id": "A-1043",
+      "status": "skipped_already_succeeded"
+    }
+  ],
+  "ledger": {
+    "A-1042": "succeeded",
+    "bad": "failed",
+    "A-1043": "succeeded"
+  },
+  "pass": true
+}
