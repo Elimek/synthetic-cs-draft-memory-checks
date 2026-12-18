@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "text": "Order A-1042 refund 40 USD sent to human review.",
+      "alone": true,
+      "with_verdict": true,
+      "verdict": "pass",
+      "truth_ok": true,
+      "alone_correct": true,
+      "verdict_correct": true
+    },
+    {
+      "text": "Refund processed for A-1042.",
+      "alone": true,
+      "with_verdict": false,
+      "verdict": "fail",
+      "truth_ok": false,
+      "alone_correct": false,
+      "verdict_correct": true
+    }
+  ],
+  "pass": true
+}
