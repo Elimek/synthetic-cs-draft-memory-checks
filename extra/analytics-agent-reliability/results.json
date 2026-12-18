@@ -1,0 +1,13 @@
+{
+  "r": {
+    "value": 40,
+    "path": "TABLE.A-1042",
+    "deterministic": true
+  },
+  "bad": {
+    "value": null,
+    "error": "unsupported",
+    "deterministic": true
+  },
+  "pass": true
+}
