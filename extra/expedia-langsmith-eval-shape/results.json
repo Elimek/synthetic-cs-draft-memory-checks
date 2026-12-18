@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "id": "c1",
+      "dims": {
+        "has_order_id": true,
+        "has_amount": true,
+        "claims_executed": false,
+        "mentions_human_review": true
+      },
+      "pred_good": true,
+      "gold": "good",
+      "ok": true
+    },
+    {
+      "id": "c2",
+      "dims": {
+        "has_order_id": false,
+        "has_amount": true,
+        "claims_executed": true,
+        "mentions_human_review": false
+      },
+      "pred_good": false,
+      "gold": "bad_claims_done",
+      "ok": true
+    },
+    {
+      "id": "c3",
+      "dims": {
+        "has_order_id": false,
+        "has_amount": false,
+        "claims_executed": false,
+        "mentions_human_review": false
+      },
+      "pred_good": false,
+      "gold": "bad_missing_ids",
+      "ok": true
+    }
+  ],
+  "pass": true
+}
