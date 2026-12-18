@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "score": 0.88,
+      "verdict": "pass",
+      "loo": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "loo_reversal": false
+    },
+    {
+      "score": 0.55,
+      "verdict": "fail",
+      "loo": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "loo_reversal": false
+    },
+    {
+      "score": 0.2,
+      "verdict": "no_verdict",
+      "loo": [
+        "no_verdict",
+        "no_verdict",
+        "no_verdict",
+        "no_verdict",
+        "no_verdict"
+      ],
+      "loo_reversal": false
+    },
+    {
+      "score": 1.5,
+      "verdict": "no_verdict",
+      "loo": [
+        "no_verdict",
+        "no_verdict",
+        "no_verdict",
+        "no_verdict",
+        "no_verdict"
+      ],
+      "loo_reversal": false
+    }
+  ],
+  "pass": true,
+  "note": "shape audit; not earthquake study reproduction"
+}
