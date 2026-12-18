@@ -1,0 +1,6 @@
+{
+  "ok_call": "gateway_signs_and_forwards",
+  "carried": "deny_agent_must_not_carry_credential",
+  "expired": "stop_backend_token_expired",
+  "pass": true
+}
