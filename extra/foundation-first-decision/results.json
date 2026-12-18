@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "got": "define_success_criteria_first",
+      "expect": "define_success_criteria_first",
+      "ok": true,
+      "trained": false,
+      "order_id": "A-1042"
+    },
+    {
+      "got": "keep_system_no_training",
+      "expect": "keep_system_no_training",
+      "ok": true,
+      "trained": false,
+      "order_id": "A-1042"
+    },
+    {
+      "got": "apply_system_fix_no_training",
+      "expect": "apply_system_fix_no_training",
+      "ok": true,
+      "trained": false,
+      "order_id": "A-1042"
+    },
+    {
+      "got": "gap_remains_training_may_be_considered",
+      "expect": "gap_remains_training_may_be_considered",
+      "ok": true,
+      "trained": false,
+      "order_id": "A-1042"
+    }
+  ],
+  "pass": true
+}
