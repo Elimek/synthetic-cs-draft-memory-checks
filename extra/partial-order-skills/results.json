@@ -1,0 +1,13 @@
+{
+  "edges": [
+    [
+      "lookup",
+      "draft"
+    ],
+    [
+      "policy",
+      "draft"
+    ]
+  ],
+  "pass": true
+}
