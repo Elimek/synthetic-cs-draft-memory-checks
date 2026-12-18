@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "actor": "anonymous",
+      "action": "view-table",
+      "got": false,
+      "expect": false,
+      "ok": true,
+      "order_id": "A-1042"
+    },
+    {
+      "actor": "did:web:cs.example",
+      "action": "view-table",
+      "got": true,
+      "expect": true,
+      "ok": true,
+      "order_id": "A-1042"
+    },
+    {
+      "actor": "did:web:cs.example",
+      "action": "insert-row",
+      "got": false,
+      "expect": false,
+      "ok": true,
+      "order_id": "A-1042"
+    },
+    {
+      "actor": "staff",
+      "action": "insert-row",
+      "got": true,
+      "expect": true,
+      "ok": true,
+      "order_id": "A-1042"
+    },
+    {
+      "actor": "unknown",
+      "action": "view-instance",
+      "got": false,
+      "expect": false,
+      "ok": true,
+      "order_id": "A-1042"
+    }
+  ],
+  "pass": true
+}
