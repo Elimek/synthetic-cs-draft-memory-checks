@@ -1,0 +1,20 @@
+{
+  "before": [
+    true,
+    true
+  ],
+  "after": [
+    false,
+    true
+  ],
+  "issues": [
+    {
+      "i": 0,
+      "type": "claims_processed"
+    }
+  ],
+  "checks": [
+    "no_processed_claim"
+  ],
+  "pass": true
+}
