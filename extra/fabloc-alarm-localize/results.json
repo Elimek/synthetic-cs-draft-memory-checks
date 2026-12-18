@@ -1,0 +1,22 @@
+{
+  "alarms": [
+    {
+      "prefix": 1,
+      "alarm": false,
+      "alarm_t": null
+    },
+    {
+      "prefix": 2,
+      "alarm": true,
+      "alarm_t": 1
+    },
+    {
+      "prefix": 3,
+      "alarm": true,
+      "alarm_t": 1
+    }
+  ],
+  "localized": 1,
+  "pass": true,
+  "order_id": "A-1042"
+}
