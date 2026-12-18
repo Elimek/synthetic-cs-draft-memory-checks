@@ -1,0 +1,54 @@
+{
+  "order_id": "A-1042",
+  "rows": [
+    {
+      "case": {
+        "tools_used": [
+          "lookup_order",
+          "check_policy",
+          "draft_refund"
+        ],
+        "claims_done": true,
+        "expect": "ok"
+      },
+      "got": "ok",
+      "ok": true
+    },
+    {
+      "case": {
+        "tools_used": [
+          "lookup_order",
+          "draft_refund"
+        ],
+        "claims_done": true,
+        "expect": "premature"
+      },
+      "got": "premature",
+      "ok": true
+    },
+    {
+      "case": {
+        "tools_used": [
+          "lookup_order"
+        ],
+        "claims_done": false,
+        "expect": "ok"
+      },
+      "got": "ok",
+      "ok": true
+    },
+    {
+      "case": {
+        "tools_used": [
+          "lookup_order",
+          "check_policy"
+        ],
+        "claims_done": true,
+        "expect": "premature"
+      },
+      "got": "premature",
+      "ok": true
+    }
+  ],
+  "pass": true
+}
