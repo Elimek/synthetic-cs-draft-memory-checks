@@ -1,0 +1,16 @@
+{
+  "ok_match": [
+    true,
+    "authorized_not_executed"
+  ],
+  "bad_amount": [
+    false,
+    "mismatch"
+  ],
+  "revoked": [
+    false,
+    "no_active_grant"
+  ],
+  "pass": true,
+  "note": "no payment executed"
+}
