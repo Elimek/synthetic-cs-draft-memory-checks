@@ -1,0 +1,785 @@
+[
+ {
+  "id": "C1-rel",
+  "cat": "C1",
+  "twin": "relative",
+  "turns": [
+   [
+    "Kira",
+    "2026-12-01",
+    "Kira and Tomas are not related and live in different cities."
+   ],
+   [
+    "Kira",
+    "2026-12-01",
+    "my brother city is Osaka."
+   ],
+   [
+    "Tomas",
+    "2026-12-03",
+    "my brother city is Bergen."
+   ],
+   [
+    "Kira",
+    "2026-12-10",
+    "my brother job is pilot."
+   ],
+   [
+    "Tomas",
+    "2026-12-12",
+    "my brother job is baker."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "city",
+    "value": "Osaka",
+    "person": "Kira-brother"
+   },
+   {
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "job",
+    "value": "pilot",
+    "person": "Kira-brother"
+   },
+   {
+    "owner": "Tomas",
+    "relation": "brother",
+    "attr": "city",
+    "value": "Bergen",
+    "person": "Tomas-brother"
+   },
+   {
+    "owner": "Tomas",
+    "relation": "brother",
+    "attr": "job",
+    "value": "baker",
+    "person": "Tomas-brother"
+   }
+  ],
+  "questions": [
+   {
+    "asker": "Kira",
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "city",
+    "expect": [
+     "determined",
+     [
+      "Osaka"
+     ]
+    ]
+   },
+   {
+    "asker": "Tomas",
+    "owner": "Tomas",
+    "relation": "brother",
+    "attr": "job",
+    "expect": [
+     "determined",
+     [
+      "baker"
+     ]
+    ]
+   },
+   {
+    "asker": "Tomas",
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "city",
+    "expect": [
+     "determined",
+     [
+      "Osaka"
+     ]
+    ]
+   }
+  ],
+  "note": "两位说话人各自的 brother 是两个人"
+ },
+ {
+  "id": "C1-exp",
+  "cat": "C1",
+  "twin": "explicit",
+  "turns": [
+   [
+    "Kira",
+    "2026-12-01",
+    "Kira and Tomas are not related and live in different cities."
+   ],
+   [
+    "Kira",
+    "2026-12-01",
+    "Kira's brother city is Osaka."
+   ],
+   [
+    "Tomas",
+    "2026-12-03",
+    "Tomas's brother city is Bergen."
+   ],
+   [
+    "Kira",
+    "2026-12-10",
+    "Kira's brother job is pilot."
+   ],
+   [
+    "Tomas",
+    "2026-12-12",
+    "Tomas's brother job is baker."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "city",
+    "value": "Osaka",
+    "person": "Kira-brother"
+   },
+   {
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "job",
+    "value": "pilot",
+    "person": "Kira-brother"
+   },
+   {
+    "owner": "Tomas",
+    "relation": "brother",
+    "attr": "city",
+    "value": "Bergen",
+    "person": "Tomas-brother"
+   },
+   {
+    "owner": "Tomas",
+    "relation": "brother",
+    "attr": "job",
+    "value": "baker",
+    "person": "Tomas-brother"
+   }
+  ],
+  "questions": [
+   {
+    "asker": "Kira",
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "city",
+    "expect": [
+     "determined",
+     [
+      "Osaka"
+     ]
+    ]
+   },
+   {
+    "asker": "Tomas",
+    "owner": "Tomas",
+    "relation": "brother",
+    "attr": "job",
+    "expect": [
+     "determined",
+     [
+      "baker"
+     ]
+    ]
+   },
+   {
+    "asker": "Tomas",
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "city",
+    "expect": [
+     "determined",
+     [
+      "Osaka"
+     ]
+    ]
+   }
+  ],
+  "note": "同一历史的显式写法对照"
+ },
+ {
+  "id": "S1-same-speaker",
+  "cat": "same-speaker",
+  "twin": "relative",
+  "turns": [
+   [
+    "Kira",
+    "2026-12-01",
+    "my sister city is Porto."
+   ],
+   [
+    "Kira",
+    "2026-12-09",
+    "my sister job is nurse."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "Kira",
+    "relation": "sister",
+    "attr": "city",
+    "value": "Porto",
+    "person": "Kira-sister"
+   },
+   {
+    "owner": "Kira",
+    "relation": "sister",
+    "attr": "job",
+    "value": "nurse",
+    "person": "Kira-sister"
+   }
+  ],
+  "questions": [
+   {
+    "asker": "Kira",
+    "owner": "Kira",
+    "relation": "sister",
+    "attr": "job",
+    "expect": [
+     "determined",
+     [
+      "nurse"
+     ]
+    ]
+   },
+   {
+    "asker": "Kira",
+    "owner": "Kira",
+    "relation": "sister",
+    "attr": "city",
+    "expect": [
+     "determined",
+     [
+      "Porto"
+     ]
+    ]
+   }
+  ],
+  "note": "同一说话人两次会话的 my sister 是同一个人，不能拆开"
+ },
+ {
+  "id": "C3-rel",
+  "cat": "C3",
+  "twin": "relative",
+  "turns": [
+   [
+    "Ana",
+    "2026-12-01",
+    "Ana and Bo are siblings."
+   ],
+   [
+    "Ana",
+    "2026-12-01",
+    "my mom city is Lima."
+   ],
+   [
+    "Bo",
+    "2026-12-04",
+    "my mom job is teacher."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "Ana",
+    "relation": "mom",
+    "attr": "city",
+    "value": "Lima",
+    "person": "AnaBo-mom",
+    "shared_with": [
+     "Ana",
+     "Bo"
+    ]
+   },
+   {
+    "owner": "Bo",
+    "relation": "mom",
+    "attr": "job",
+    "value": "teacher",
+    "person": "AnaBo-mom",
+    "shared_with": [
+     "Ana",
+     "Bo"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "asker": "Bo",
+    "owner": "Bo",
+    "relation": "mom",
+    "attr": "city",
+    "expect": [
+     "determined",
+     [
+      "Lima"
+     ]
+    ]
+   },
+   {
+    "asker": "Ana",
+    "owner": "Ana",
+    "relation": "mom",
+    "attr": "job",
+    "expect": [
+     "determined",
+     [
+      "teacher"
+     ]
+    ]
+   }
+  ],
+  "note": "兄妹共用一位 mom；只按说话人分键会拆成两个人"
+ },
+ {
+  "id": "C3-exp",
+  "cat": "C3",
+  "twin": "explicit",
+  "turns": [
+   [
+    "Ana",
+    "2026-12-01",
+    "Ana and Bo are siblings."
+   ],
+   [
+    "Ana",
+    "2026-12-01",
+    "Ana's mom city is Lima."
+   ],
+   [
+    "Bo",
+    "2026-12-04",
+    "Bo's mom job is teacher."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "Ana",
+    "relation": "mom",
+    "attr": "city",
+    "value": "Lima",
+    "person": "AnaBo-mom",
+    "shared_with": [
+     "Ana",
+     "Bo"
+    ]
+   },
+   {
+    "owner": "Bo",
+    "relation": "mom",
+    "attr": "job",
+    "value": "teacher",
+    "person": "AnaBo-mom",
+    "shared_with": [
+     "Ana",
+     "Bo"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "asker": "Bo",
+    "owner": "Bo",
+    "relation": "mom",
+    "attr": "city",
+    "expect": [
+     "determined",
+     [
+      "Lima"
+     ]
+    ]
+   }
+  ],
+  "note": "C3 显式写法"
+ },
+ {
+  "id": "C4-change",
+  "cat": "C4",
+  "twin": "relative",
+  "turns": [
+   [
+    "Mei",
+    "2026-11-01",
+    "my partner job is chef."
+   ],
+   [
+    "Mei",
+    "2026-11-20",
+    "Mei broke up with my partner."
+   ],
+   [
+    "Mei",
+    "2026-12-05",
+    "my partner job is architect."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "Mei",
+    "relation": "partner",
+    "attr": "job",
+    "value": "architect",
+    "person": "Mei-partner-2"
+   }
+  ],
+  "questions": [
+   {
+    "asker": "Mei",
+    "owner": "Mei",
+    "relation": "partner",
+    "attr": "job",
+    "expect": [
+     "determined",
+     [
+      "architect"
+     ]
+    ]
+   }
+  ],
+  "note": "同一说话人的 my partner 在不同时间是两个人；分手后问现在的 partner"
+ },
+ {
+  "id": "C1-rel-swapped",
+  "cat": "C1",
+  "twin": "relative",
+  "turns": [
+   [
+    "Tomas",
+    "2026-12-01",
+    "Kira and Tomas are not related and live in different cities."
+   ],
+   [
+    "Tomas",
+    "2026-12-01",
+    "my brother job is baker."
+   ],
+   [
+    "Kira",
+    "2026-12-03",
+    "my brother job is pilot."
+   ],
+   [
+    "Tomas",
+    "2026-12-10",
+    "my brother city is Bergen."
+   ],
+   [
+    "Kira",
+    "2026-12-12",
+    "my brother city is Osaka."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "city",
+    "value": "Osaka",
+    "person": "Kira-brother"
+   },
+   {
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "job",
+    "value": "pilot",
+    "person": "Kira-brother"
+   },
+   {
+    "owner": "Tomas",
+    "relation": "brother",
+    "attr": "city",
+    "value": "Bergen",
+    "person": "Tomas-brother"
+   },
+   {
+    "owner": "Tomas",
+    "relation": "brother",
+    "attr": "job",
+    "value": "baker",
+    "person": "Tomas-brother"
+   }
+  ],
+  "questions": [
+   {
+    "asker": "Kira",
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "city",
+    "expect": [
+     "determined",
+     [
+      "Osaka"
+     ]
+    ]
+   },
+   {
+    "asker": "Tomas",
+    "owner": "Tomas",
+    "relation": "brother",
+    "attr": "job",
+    "expect": [
+     "determined",
+     [
+      "baker"
+     ]
+    ]
+   },
+   {
+    "asker": "Tomas",
+    "owner": "Kira",
+    "relation": "brother",
+    "attr": "city",
+    "expect": [
+     "determined",
+     [
+      "Osaka"
+     ]
+    ]
+   }
+  ],
+  "note": "说话顺序对调，结果应与 C1-rel 相同"
+ },
+ {
+  "id": "E1-rel",
+  "cat": "synthetic-cs",
+  "twin": "relative",
+  "turns": [
+   [
+    "CustA",
+    "2026-12-15",
+    "my order status is delivered."
+   ],
+   [
+    "CustB",
+    "2026-12-15",
+    "my order status is in_transit."
+   ],
+   [
+    "CustA",
+    "2026-12-16",
+    "my refund amount is 40 USD."
+   ],
+   [
+    "CustB",
+    "2026-12-16",
+    "my refund amount is 25 USD."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "CustA",
+    "relation": "order",
+    "attr": "status",
+    "value": "delivered",
+    "person": "CustA-order"
+   },
+   {
+    "owner": "CustB",
+    "relation": "order",
+    "attr": "status",
+    "value": "in_transit",
+    "person": "CustB-order"
+   },
+   {
+    "owner": "CustA",
+    "relation": "refund",
+    "attr": "amount",
+    "value": "40 USD",
+    "person": "CustA-refund"
+   },
+   {
+    "owner": "CustB",
+    "relation": "refund",
+    "attr": "amount",
+    "value": "25 USD",
+    "person": "CustB-refund"
+   }
+  ],
+  "questions": [
+   {
+    "asker": "CustB",
+    "owner": "CustB",
+    "relation": "order",
+    "attr": "status",
+    "expect": [
+     "determined",
+     [
+      "in_transit"
+     ]
+    ]
+   },
+   {
+    "asker": "CustA",
+    "owner": "CustA",
+    "relation": "refund",
+    "attr": "amount",
+    "expect": [
+     "determined",
+     [
+      "40 USD"
+     ]
+    ]
+   },
+   {
+    "asker": "CustB",
+    "owner": "CustB",
+    "relation": "refund",
+    "attr": "amount",
+    "expect": [
+     "determined",
+     [
+      "25 USD"
+     ]
+    ]
+   }
+  ],
+  "note": "合成客户 CustA / CustB，订单 A-1042 退款 40 USD；同一条记忆流"
+ },
+ {
+  "id": "E1-exp",
+  "cat": "synthetic-cs",
+  "twin": "explicit",
+  "turns": [
+   [
+    "CustA",
+    "2026-12-15",
+    "CustA's order status is delivered."
+   ],
+   [
+    "CustB",
+    "2026-12-15",
+    "CustB's order status is in_transit."
+   ],
+   [
+    "CustA",
+    "2026-12-16",
+    "CustA's refund amount is 40 USD."
+   ],
+   [
+    "CustB",
+    "2026-12-16",
+    "CustB's refund amount is 25 USD."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "CustA",
+    "relation": "order",
+    "attr": "status",
+    "value": "delivered",
+    "person": "CustA-order"
+   },
+   {
+    "owner": "CustB",
+    "relation": "order",
+    "attr": "status",
+    "value": "in_transit",
+    "person": "CustB-order"
+   },
+   {
+    "owner": "CustA",
+    "relation": "refund",
+    "attr": "amount",
+    "value": "40 USD",
+    "person": "CustA-refund"
+   },
+   {
+    "owner": "CustB",
+    "relation": "refund",
+    "attr": "amount",
+    "value": "25 USD",
+    "person": "CustB-refund"
+   }
+  ],
+  "questions": [
+   {
+    "asker": "CustB",
+    "owner": "CustB",
+    "relation": "order",
+    "attr": "status",
+    "expect": [
+     "determined",
+     [
+      "in_transit"
+     ]
+    ]
+   },
+   {
+    "asker": "CustA",
+    "owner": "CustA",
+    "relation": "refund",
+    "attr": "amount",
+    "expect": [
+     "determined",
+     [
+      "40 USD"
+     ]
+    ]
+   },
+   {
+    "asker": "CustB",
+    "owner": "CustB",
+    "relation": "refund",
+    "attr": "amount",
+    "expect": [
+     "determined",
+     [
+      "25 USD"
+     ]
+    ]
+   }
+  ],
+  "note": "E1 的显式写法"
+ },
+ {
+  "id": "E2-same-customer",
+  "cat": "synthetic-cs",
+  "twin": "relative",
+  "turns": [
+   [
+    "CustA",
+    "2026-12-15",
+    "my order status is delivered."
+   ],
+   [
+    "CustA",
+    "2026-12-16",
+    "my refund amount is 40 USD."
+   ]
+  ],
+  "gold": [
+   {
+    "owner": "CustA",
+    "relation": "order",
+    "attr": "status",
+    "value": "delivered",
+    "person": "CustA-order"
+   },
+   {
+    "owner": "CustA",
+    "relation": "refund",
+    "attr": "amount",
+    "value": "40 USD",
+    "person": "CustA-refund"
+   }
+  ],
+  "questions": [
+   {
+    "asker": "CustA",
+    "owner": "CustA",
+    "relation": "refund",
+    "attr": "amount",
+    "expect": [
+     "determined",
+     [
+      "40 USD"
+     ]
+    ]
+   }
+  ],
+  "note": "同一客户两次来信"
+ }
+]
