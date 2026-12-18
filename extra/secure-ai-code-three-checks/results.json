@@ -1,0 +1,15 @@
+{
+  "build": [
+    "secret_exposed_even_if_tests_pass",
+    "query_concatenates_input"
+  ],
+  "merge": [
+    "reviewer_change_introduced_secret"
+  ],
+  "project": [
+    "risk_outside_the_change"
+  ],
+  "clean": [],
+  "pass": true,
+  "order_id": "A-1042"
+}
