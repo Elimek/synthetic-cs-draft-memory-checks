@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "mode": "solo",
+      "steps": [
+        "lookup",
+        "draft"
+      ],
+      "ok": false,
+      "dup_work": 0
+    },
+    {
+      "mode": "swarm",
+      "steps": [
+        "lookup",
+        "lookup",
+        "lookup",
+        "policy",
+        "draft"
+      ],
+      "ok": true,
+      "dup_work": 2
+    },
+    {
+      "mode": "messageboard",
+      "steps": [
+        "lookup",
+        "policy",
+        "draft"
+      ],
+      "ok": true,
+      "dup_work": 0,
+      "log": [
+        [
+          "A",
+          "do",
+          "lookup"
+        ],
+        [
+          "B",
+          "do",
+          "policy"
+        ],
+        [
+          "C",
+          "do",
+          "draft"
+        ]
+      ]
+    }
+  ],
+  "pass": true
+}
