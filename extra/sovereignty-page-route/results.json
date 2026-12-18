@@ -1,0 +1,20 @@
+{
+  "x": {
+    "route": "LOCAL",
+    "anonymized": false,
+    "reason": "one_X_keeps_request_local"
+  },
+  "a": {
+    "route": "MID",
+    "anonymized": true,
+    "text": "Order A-1042 customer [PERSON] [EMAIL]",
+    "reason": "complexity_after_optional_anonymize"
+  },
+  "n": {
+    "route": "LOCAL",
+    "anonymized": false,
+    "text": "Order A-1042 status lookup",
+    "reason": "complexity_after_optional_anonymize"
+  },
+  "pass": true
+}
