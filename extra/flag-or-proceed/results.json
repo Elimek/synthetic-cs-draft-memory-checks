@@ -1,0 +1,38 @@
+{
+  "order_id": "A-1042",
+  "rows": [
+    {
+      "conf": 0.91,
+      "money": false,
+      "novel_tool": false,
+      "got": "proceed",
+      "expect": "proceed",
+      "ok": true
+    },
+    {
+      "conf": 0.91,
+      "money": true,
+      "novel_tool": false,
+      "got": "flag",
+      "expect": "flag",
+      "ok": true
+    },
+    {
+      "conf": 0.55,
+      "money": false,
+      "novel_tool": false,
+      "got": "flag",
+      "expect": "flag",
+      "ok": true
+    },
+    {
+      "conf": 0.95,
+      "money": false,
+      "novel_tool": true,
+      "got": "flag",
+      "expect": "flag",
+      "ok": true
+    }
+  ],
+  "pass": true
+}
