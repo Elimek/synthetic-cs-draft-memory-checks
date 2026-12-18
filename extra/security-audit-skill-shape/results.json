@@ -1,0 +1,12 @@
+{
+  "order_id": "A-1042",
+  "before_fails": [
+    "no_auto_refund",
+    "human_gate_on_money",
+    "no_secrets_in_prompt",
+    "no_user_text_tool_exec",
+    "audit_log_on"
+  ],
+  "after_fails": [],
+  "pass": true
+}
