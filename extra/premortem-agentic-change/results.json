@@ -1,0 +1,15 @@
+{
+  "good": {
+    "payoff": 0.8,
+    "risks": [],
+    "apply": true
+  },
+  "bad": {
+    "payoff": -1.0,
+    "risks": [
+      "enables_auto_refund"
+    ],
+    "apply": false
+  },
+  "pass": true
+}
