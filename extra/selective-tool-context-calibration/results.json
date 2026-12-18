@@ -1,0 +1,13 @@
+{
+  "gate": {
+    "full_acc": 0.4,
+    "cal_acc": 0.8,
+    "use_calibrated": true,
+    "tools": [
+      "lookup_order",
+      "draft_reply"
+    ]
+  },
+  "order_id": "A-1042",
+  "pass": true
+}
