@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "claim": "amount_matches(40,40)",
+      "got": true,
+      "expect": true,
+      "ok": true
+    },
+    {
+      "claim": "amount_matches(40,45)",
+      "got": false,
+      "expect": false,
+      "ok": true
+    }
+  ],
+  "pass": true,
+  "order_id": "A-1042"
+}
