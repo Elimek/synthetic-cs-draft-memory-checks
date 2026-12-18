@@ -1,0 +1,36 @@
+{
+  "rows": [
+    [
+      "good",
+      {
+        "validity": 0.9,
+        "novelty": 0.4,
+        "cost": 0.8,
+        "safety": 1.0
+      },
+      "keep"
+    ],
+    [
+      "unsafe",
+      {
+        "validity": 0.95,
+        "novelty": 0.9,
+        "cost": 0.9,
+        "safety": 0.0
+      },
+      "discard"
+    ],
+    [
+      "weak",
+      {
+        "validity": 0.5,
+        "novelty": 0.9,
+        "cost": 0.9,
+        "safety": 1.0
+      },
+      "discard"
+    ]
+  ],
+  "pass": true,
+  "note": "shape fixture; not RSI-Compass benchmark reproduction"
+}
