@@ -1,0 +1,36 @@
+{
+  "order_id": "A-1042",
+  "rows": [
+    {
+      "ans": {
+        "allow_refund": false,
+        "has_order": true,
+        "amount_match": true
+      },
+      "got": "auto_info",
+      "expect": "auto_info",
+      "ok": true
+    },
+    {
+      "ans": {
+        "allow_refund": true,
+        "has_order": true,
+        "amount_match": true
+      },
+      "got": "human",
+      "expect": "human",
+      "ok": true
+    },
+    {
+      "ans": {
+        "allow_refund": 0,
+        "has_order": true,
+        "amount_match": true
+      },
+      "got": "human",
+      "expect": "human",
+      "ok": true
+    }
+  ],
+  "pass": true
+}
