@@ -1,0 +1,15 @@
+{
+  "downstream_of_orders_raw": [
+    "orders_clean",
+    "refund_candidates",
+    "cs_draft_A-1042"
+  ],
+  "upstream_of_draft": [
+    "refund_candidates",
+    "orders_clean",
+    "orders_raw"
+  ],
+  "pass": true,
+  "order_id": "A-1042",
+  "amount_usd": 40
+}
