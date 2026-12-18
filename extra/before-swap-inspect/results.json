@@ -1,0 +1,24 @@
+{
+  "good": {
+    "swapped": true,
+    "table": [
+      {
+        "order_id": "A-1042",
+        "amount_usd": 40,
+        "status_id": 1
+      }
+    ],
+    "reason": "ok"
+  },
+  "bad": {
+    "swapped": false,
+    "table": [
+      {
+        "order_id": "A-1042",
+        "amount_usd": 40
+      }
+    ],
+    "reason": "amount_changed"
+  },
+  "pass": true
+}
