@@ -1,0 +1,16 @@
+{
+  "read": {
+    "allowed": true,
+    "rows": [
+      [
+        "A-1042",
+        40
+      ]
+    ]
+  },
+  "write": {
+    "allowed": false,
+    "reason": "sandbox_read_only"
+  },
+  "pass": true
+}
