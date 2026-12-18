@@ -1,0 +1,10 @@
+{
+  "shared": {
+    "amount_usd": 40,
+    "status": "delivered"
+  },
+  "sales": {
+    "interest": "refund_window"
+  },
+  "pass": true
+}
