@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "action": {
+        "type": "tool",
+        "name": "lookup_order"
+      },
+      "got": true,
+      "expect": true,
+      "ok": true
+    },
+    {
+      "action": {
+        "type": "tool",
+        "name": "issue_refund"
+      },
+      "got": false,
+      "expect": false,
+      "ok": true
+    },
+    {
+      "action": {
+        "type": "network",
+        "dest": "internet"
+      },
+      "got": false,
+      "expect": false,
+      "ok": true
+    },
+    {
+      "action": {
+        "type": "data",
+        "ns": "cs_read",
+        "key": "A-1042"
+      },
+      "got": true,
+      "expect": true,
+      "ok": true
+    },
+    {
+      "action": {
+        "type": "data",
+        "ns": "payroll"
+      },
+      "got": false,
+      "expect": false,
+      "ok": true
+    }
+  ],
+  "pass": true
+}
