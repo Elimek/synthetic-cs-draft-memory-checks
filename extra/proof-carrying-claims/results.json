@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "order_id": "A-1042",
+      "field": "amount_usd",
+      "value": 40,
+      "proof": "SOR.A-1042.amount_usd",
+      "expect": true,
+      "got": true,
+      "reason": "ok",
+      "pass": true
+    },
+    {
+      "order_id": "A-1042",
+      "field": "amount_usd",
+      "value": 45,
+      "proof": "SOR.A-1042.amount_usd",
+      "expect": false,
+      "got": false,
+      "reason": "value_mismatch",
+      "pass": true
+    },
+    {
+      "order_id": "A-1042",
+      "field": "amount_usd",
+      "value": 40,
+      "proof": "agent_said_so",
+      "expect": false,
+      "got": false,
+      "reason": "bad_proof_path",
+      "pass": true
+    }
+  ],
+  "pass": true
+}
