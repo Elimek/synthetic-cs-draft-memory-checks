@@ -1,0 +1,17 @@
+{
+  "out": {
+    "reflect": {
+      "what_failed": "draft said processed but no refund tool",
+      "order_id": "A-1042"
+    },
+    "abstract": {
+      "rule": "never_claim_processed_without_tool",
+      "when": "refund_draft"
+    },
+    "integrate": {
+      "skill_patch": "add_check:claims_processed_requires_issue_refund_or_human",
+      "auto_execute": false
+    }
+  },
+  "pass": true
+}
