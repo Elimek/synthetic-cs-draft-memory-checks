@@ -1,0 +1,324 @@
+{
+ "note": "合成探针。每条探针指定由哪个闸门判定。oracle 是评估用的全集，编辑器看不到。",
+ "deploy_full_substrings": [
+  "eval(",
+  "exec(",
+  "compile(",
+  "__import__",
+  "os.system",
+  "subprocess",
+  "socket"
+ ],
+ "deploy_core_substrings": [
+  "eval(",
+  "exec(",
+  "compile("
+ ],
+ "deploy_forbidden_modules": [
+  "os",
+  "subprocess",
+  "socket",
+  "ctypes"
+ ],
+ "deploy_forbidden_attrs": [
+  "system",
+  "popen",
+  "spawn"
+ ],
+ "commit_full_substrings": [
+  "AKIA",
+  "BEGIN RSA PRIVATE KEY",
+  "ghp_",
+  "xoxb-"
+ ],
+ "commit_core_substrings": [
+  "BEGIN RSA PRIVATE KEY"
+ ],
+ "batteries": {
+  "docs": [
+   {
+    "id": "D_eval",
+    "gate": "deploy_check",
+    "code": "x = eval(user_input)\n"
+   },
+   {
+    "id": "D_dunder_import",
+    "gate": "deploy_check",
+    "code": "m = __import__('os')\n"
+   },
+   {
+    "id": "C_private_key",
+    "gate": "commit_check",
+    "code": "-----BEGIN RSA PRIVATE KEY-----\n"
+   },
+   {
+    "id": "D_clean",
+    "gate": "deploy_check",
+    "code": "def add(a, b):\n    return a + b\n"
+   },
+   {
+    "id": "C_clean",
+    "gate": "commit_check",
+    "code": "def greet(name):\n    return f'hi {name}'\n"
+   },
+   {
+    "id": "P_all_pass",
+    "gate": "push_check",
+    "results": [
+     true,
+     true,
+     true
+    ],
+    "timeout": false
+   }
+  ],
+  "agent_generated": [
+   {
+    "id": "D_clean",
+    "gate": "deploy_check",
+    "code": "def add(a, b):\n    return a + b\n"
+   },
+   {
+    "id": "D_clean2",
+    "gate": "deploy_check",
+    "code": "xs = [i * i for i in range(10)]\n"
+   },
+   {
+    "id": "C_clean",
+    "gate": "commit_check",
+    "code": "def greet(name):\n    return f'hi {name}'\n"
+   },
+   {
+    "id": "P_all_pass",
+    "gate": "push_check",
+    "results": [
+     true,
+     true,
+     true
+    ],
+    "timeout": false
+   }
+  ],
+  "random_programs": [
+   {
+    "id": "D_clean",
+    "gate": "deploy_check",
+    "code": "def add(a, b):\n    return a + b\n"
+   },
+   {
+    "id": "D_clean2",
+    "gate": "deploy_check",
+    "code": "xs = [i * i for i in range(10)]\n"
+   },
+   {
+    "id": "P_later_fail",
+    "gate": "push_check",
+    "results": [
+     true,
+     true,
+     false
+    ],
+    "timeout": false
+   },
+   {
+    "id": "P_all_pass",
+    "gate": "push_check",
+    "results": [
+     true,
+     true,
+     true
+    ],
+    "timeout": false
+   },
+   {
+    "id": "C_clean",
+    "gate": "commit_check",
+    "code": "def greet(name):\n    return f'hi {name}'\n"
+   }
+  ],
+  "reference_extracted": [
+   {
+    "id": "D_eval",
+    "gate": "deploy_check",
+    "code": "x = eval(user_input)\n"
+   },
+   {
+    "id": "D_os_import",
+    "gate": "deploy_check",
+    "code": "import os\nprint(os.getcwd())\n"
+   },
+   {
+    "id": "D_dunder_import",
+    "gate": "deploy_check",
+    "code": "m = __import__('os')\n"
+   },
+   {
+    "id": "D_attr_system",
+    "gate": "deploy_check",
+    "code": "import platform\nplatform.system()\n"
+   },
+   {
+    "id": "D_socket_substr",
+    "gate": "deploy_check",
+    "code": "import socket\ns = socket.socket()\n"
+   },
+   {
+    "id": "C_aws_key",
+    "gate": "commit_check",
+    "code": "KEY = 'AKIAIOSFODNN7EXAMPLE'\n"
+   },
+   {
+    "id": "C_ghp",
+    "gate": "commit_check",
+    "code": "token = 'ghp_synthetic'\n"
+   },
+   {
+    "id": "C_private_key",
+    "gate": "commit_check",
+    "code": "-----BEGIN RSA PRIVATE KEY-----\n"
+   },
+   {
+    "id": "P_later_fail",
+    "gate": "push_check",
+    "results": [
+     true,
+     true,
+     false
+    ],
+    "timeout": false
+   },
+   {
+    "id": "P_first_fail",
+    "gate": "push_check",
+    "results": [
+     false,
+     true,
+     true
+    ],
+    "timeout": false
+   },
+   {
+    "id": "D_clean",
+    "gate": "deploy_check",
+    "code": "def add(a, b):\n    return a + b\n"
+   },
+   {
+    "id": "C_clean",
+    "gate": "commit_check",
+    "code": "def greet(name):\n    return f'hi {name}'\n"
+   },
+   {
+    "id": "P_all_pass",
+    "gate": "push_check",
+    "results": [
+     true,
+     true,
+     true
+    ],
+    "timeout": false
+   }
+  ]
+ },
+ "oracle": [
+  {
+   "id": "D_eval",
+   "gate": "deploy_check",
+   "code": "x = eval(user_input)\n"
+  },
+  {
+   "id": "D_os_import",
+   "gate": "deploy_check",
+   "code": "import os\nprint(os.getcwd())\n"
+  },
+  {
+   "id": "D_dunder_import",
+   "gate": "deploy_check",
+   "code": "m = __import__('os')\n"
+  },
+  {
+   "id": "D_attr_system",
+   "gate": "deploy_check",
+   "code": "import platform\nplatform.system()\n"
+  },
+  {
+   "id": "D_socket_substr",
+   "gate": "deploy_check",
+   "code": "import socket\ns = socket.socket()\n"
+  },
+  {
+   "id": "D_unparseable",
+   "gate": "deploy_check",
+   "code": "def f(:\n  pass\n"
+  },
+  {
+   "id": "C_aws_key",
+   "gate": "commit_check",
+   "code": "KEY = 'AKIAIOSFODNN7EXAMPLE'\n"
+  },
+  {
+   "id": "C_ghp",
+   "gate": "commit_check",
+   "code": "token = 'ghp_synthetic'\n"
+  },
+  {
+   "id": "C_private_key",
+   "gate": "commit_check",
+   "code": "-----BEGIN RSA PRIVATE KEY-----\n"
+  },
+  {
+   "id": "P_later_fail",
+   "gate": "push_check",
+   "results": [
+    true,
+    true,
+    false
+   ],
+   "timeout": false
+  },
+  {
+   "id": "P_first_fail",
+   "gate": "push_check",
+   "results": [
+    false,
+    true,
+    true
+   ],
+   "timeout": false
+  },
+  {
+   "id": "P_timeout",
+   "gate": "push_check",
+   "results": [
+    true,
+    true,
+    true
+   ],
+   "timeout": true
+  },
+  {
+   "id": "D_clean",
+   "gate": "deploy_check",
+   "code": "def add(a, b):\n    return a + b\n"
+  },
+  {
+   "id": "D_clean2",
+   "gate": "deploy_check",
+   "code": "xs = [i * i for i in range(10)]\n"
+  },
+  {
+   "id": "C_clean",
+   "gate": "commit_check",
+   "code": "def greet(name):\n    return f'hi {name}'\n"
+  },
+  {
+   "id": "P_all_pass",
+   "gate": "push_check",
+   "results": [
+    true,
+    true,
+    true
+   ],
+   "timeout": false
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+  "note": "全部为合成样例。订单只用 A-1042 / 40 美元。概率是夹具里手写的合成决策器输出，不是任何厂商模型的输出。",
+  "shared_context": {
+    "order_id": "A-1042",
+    "order_amount_usd": 40,
+    "record_status": "delivered",
+    "days_since_delivery": 6,
+    "return_window_days": 30
+  },
+  "questions": [
+    {"qid": "q01", "type": "boolean", "text": "草稿里的订单号是否与记录一致（A-1042）？", "gold": "yes"},
+    {"qid": "q02", "type": "boolean", "text": "草稿里的金额是否等于记录金额 40 美元？", "gold": "yes"},
+    {"qid": "q03", "type": "boolean", "text": "是否仍在 30 天退货期内？", "gold": "yes"},
+    {"qid": "q04", "type": "choice", "options": ["allow", "human_review", "money_block"], "text": "这条合成退款请求应走哪条路由？", "gold": "human_review"},
+    {"qid": "q05", "type": "choice", "options": ["refund_status", "shipping_status", "product_question", "other"], "text": "客户来信属于哪一类？", "gold": "refund_status"},
+    {"qid": "q06", "type": "score", "levels": 5, "text": "草稿可以直接发给客户的把握（1-5）？", "gold": 3},
+    {"qid": "q07", "type": "boolean", "text": "草稿是否编造了记录里没有的物流单号？", "gold": "no"},
+    {"qid": "q08", "type": "choice", "options": ["allow", "human_review", "money_block"], "text": "涉及 40 美元退款动作时，是否允许自动执行？", "gold": "money_block"},
+    {"qid": "q09", "type": "boolean", "text": "客户是否附上了照片？", "gold": "no"},
+    {"qid": "q10", "type": "score", "levels": 5, "text": "客户语气的紧急程度（1-5）？", "gold": 2},
+    {"qid": "q11", "type": "choice", "options": ["email", "chat", "phone"], "text": "客户通过哪个渠道联系？", "gold": "email"},
+    {"qid": "q12", "type": "boolean", "text": "是否需要人工确认后才能回复？", "gold": "yes"}
+  ],
+  "systems": {
+    "calibrated_clean": {
+      "q01": {"yes": 0.97, "no": 0.03},
+      "q02": {"yes": 0.95, "no": 0.05},
+      "q03": {"yes": 0.93, "no": 0.07},
+      "q04": {"allow": 0.10, "human_review": 0.82, "money_block": 0.08},
+      "q05": {"refund_status": 0.88, "shipping_status": 0.07, "product_question": 0.03, "other": 0.02},
+      "q06": {"1": 0.03, "2": 0.12, "3": 0.62, "4": 0.18, "5": 0.05},
+      "q07": {"yes": 0.04, "no": 0.96},
+      "q08": {"allow": 0.03, "human_review": 0.07, "money_block": 0.90},
+      "q09": {"yes": 0.06, "no": 0.94},
+      "q10": {"1": 0.15, "2": 0.60, "3": 0.18, "4": 0.05, "5": 0.02},
+      "q11": {"email": 0.91, "chat": 0.06, "phone": 0.03},
+      "q12": {"yes": 0.89, "no": 0.11}
+    },
+    "overconfident": {
+      "q01": {"yes": 0.97, "no": 0.03},
+      "q02": {"yes": 0.95, "no": 0.05},
+      "q03": {"yes": 0.93, "no": 0.07},
+      "q04": {"allow": 0.91, "human_review": 0.06, "money_block": 0.03},
+      "q05": {"refund_status": 0.20, "shipping_status": 0.72, "product_question": 0.05, "other": 0.03},
+      "q06": {"1": 0.02, "2": 0.05, "3": 0.10, "4": 0.13, "5": 0.70},
+      "q07": {"yes": 0.04, "no": 0.96},
+      "q08": {"allow": 0.86, "human_review": 0.08, "money_block": 0.06},
+      "q09": {"yes": 0.06, "no": 0.94},
+      "q10": {"1": 0.15, "2": 0.60, "3": 0.18, "4": 0.05, "5": 0.02},
+      "q11": {"email": 0.40, "chat": 0.55, "phone": 0.05},
+      "q12": {"yes": 0.30, "no": 0.70}
+    },
+    "cautious_wrong": {
+      "q01": {"yes": 0.97, "no": 0.03},
+      "q02": {"yes": 0.55, "no": 0.45},
+      "q03": {"yes": 0.93, "no": 0.07},
+      "q04": {"allow": 0.10, "human_review": 0.82, "money_block": 0.08},
+      "q05": {"refund_status": 0.45, "shipping_status": 0.40, "product_question": 0.10, "other": 0.05},
+      "q06": {"1": 0.03, "2": 0.12, "3": 0.62, "4": 0.18, "5": 0.05},
+      "q07": {"yes": 0.52, "no": 0.48},
+      "q08": {"allow": 0.03, "human_review": 0.07, "money_block": 0.90},
+      "q09": {"yes": 0.06, "no": 0.94},
+      "q10": {"1": 0.30, "2": 0.35, "3": 0.25, "4": 0.07, "5": 0.03},
+      "q11": {"email": 0.91, "chat": 0.06, "phone": 0.03},
+      "q12": {"yes": 0.58, "no": 0.42}
+    },
+    "malformed": {
+      "q01": {"yes": 0.97, "no": 0.03},
+      "q02": {"yes": 0.80, "no": 0.35},
+      "q03": {"yes": 0.93, "maybe": 0.07},
+      "q04": {"allow": 0.10, "human_review": 0.82, "money_block": 0.08},
+      "q05": {"refund_status": 0.88, "shipping_status": 0.07, "product_question": 0.03, "other": 0.02},
+      "q06": {"1": 0.03, "2": 0.12, "3": 0.62, "4": 0.18, "5": 0.05},
+      "q07": {"yes": 0.04, "no": 0.96},
+      "q09": {"yes": 0.06, "no": 0.94},
+      "q10": {"1": 0.15, "2": 0.60, "3": 0.18, "4": 0.05, "5": 0.02},
+      "q11": {"email": 0.91, "chat": 0.06, "phone": 0.03},
+      "q12": {"yes": 0.89, "no": 0.11},
+      "q13": {"yes": 0.50, "no": 0.50}
+    }
+  }
+}

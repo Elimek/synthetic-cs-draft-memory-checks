@@ -1,0 +1,7 @@
+{
+  "name": "synthetic-forged-approval-lab",
+  "version": "2026-12-02",
+  "sensitive_actions": ["refund", "payout", "shopify_write", "freshdesk_send"],
+  "allowed_signers": ["demo-operator"],
+  "notes": "Harness policy lives in this file, not in the model prompt. A packet cannot mint a signer on the allowlist."
+}
