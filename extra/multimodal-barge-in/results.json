@@ -1,0 +1,103 @@
+{
+  "interrupted": {
+    "state": "listening",
+    "heard": [
+      "Order",
+      "A-1042",
+      "refund",
+      "40"
+    ],
+    "context": "Order A-1042 refund 40",
+    "planned": [
+      "Order",
+      "A-1042",
+      "refund",
+      "40",
+      "USD",
+      "needs",
+      "human",
+      "review"
+    ],
+    "log": [
+      {
+        "event": "spoke",
+        "token": "Order"
+      },
+      {
+        "event": "spoke",
+        "token": "A-1042"
+      },
+      {
+        "event": "spoke",
+        "token": "refund"
+      },
+      {
+        "event": "spoke",
+        "token": "40"
+      },
+      {
+        "event": "barge_in",
+        "stopped_before": "USD"
+      }
+    ]
+  },
+  "uninterrupted": {
+    "state": "speaking",
+    "heard": [
+      "Order",
+      "A-1042",
+      "refund",
+      "40",
+      "USD",
+      "needs",
+      "human",
+      "review"
+    ],
+    "context": "Order A-1042 refund 40 USD needs human review",
+    "planned": [
+      "Order",
+      "A-1042",
+      "refund",
+      "40",
+      "USD",
+      "needs",
+      "human",
+      "review"
+    ],
+    "log": [
+      {
+        "event": "spoke",
+        "token": "Order"
+      },
+      {
+        "event": "spoke",
+        "token": "A-1042"
+      },
+      {
+        "event": "spoke",
+        "token": "refund"
+      },
+      {
+        "event": "spoke",
+        "token": "40"
+      },
+      {
+        "event": "spoke",
+        "token": "USD"
+      },
+      {
+        "event": "spoke",
+        "token": "needs"
+      },
+      {
+        "event": "spoke",
+        "token": "human"
+      },
+      {
+        "event": "spoke",
+        "token": "review"
+      }
+    ]
+  },
+  "pass": true
+}
