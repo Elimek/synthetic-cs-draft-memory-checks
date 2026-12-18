@@ -1,0 +1,9 @@
+{
+  "promote": {
+    "lookup_and_format": true
+  },
+  "counts": {
+    "lookup_and_format": 3
+  },
+  "pass": true
+}
