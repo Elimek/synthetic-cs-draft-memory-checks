@@ -1,0 +1,25 @@
+{
+  "best": "Order A-1042: 40 USD refund request sent to human review.",
+  "history": [
+    {
+      "text": "Refund done.",
+      "fails": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Order A-1042 refunded.",
+      "fails": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Order A-1042: 40 USD refund request sent to human review.",
+      "fails": []
+    }
+  ],
+  "pass": true
+}
