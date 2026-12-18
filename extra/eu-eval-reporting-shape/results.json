@@ -1,0 +1,35 @@
+{
+  "complete": {
+    "ok": true,
+    "missing": [],
+    "record": {
+      "task_subset": [
+        "refund_draft_wording",
+        "order_id_present"
+      ],
+      "repeats": 3,
+      "simulated_user": "scripted_customer",
+      "judge_model": "rule_checker",
+      "score": 1.0,
+      "order_id": "A-1042"
+    }
+  },
+  "score_only": {
+    "ok": false,
+    "missing": [
+      "task_subset",
+      "repeats",
+      "simulated_user",
+      "judge_model"
+    ],
+    "record": {
+      "task_subset": null,
+      "repeats": null,
+      "simulated_user": null,
+      "judge_model": null,
+      "score": 0.8,
+      "order_id": "A-1042"
+    }
+  },
+  "pass": true
+}
