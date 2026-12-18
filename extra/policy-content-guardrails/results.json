@@ -1,0 +1,20 @@
+{
+  "rows": [
+    {
+      "action": "allow",
+      "text": "Draft refund A-1042 for 40 USD",
+      "direction": "input"
+    },
+    {
+      "action": "block",
+      "text": null,
+      "direction": "input"
+    },
+    {
+      "action": "redact",
+      "text": "card [REDACTED] on file",
+      "direction": "output"
+    }
+  ],
+  "pass": true
+}
