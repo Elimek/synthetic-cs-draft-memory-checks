@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "req": {
+        "agent_id": "cs1",
+        "purpose": "cs_draft",
+        "tool": "draft_reply",
+        "order_id": "A-1042"
+      },
+      "got": "allow",
+      "why": "ok",
+      "ok": true
+    },
+    {
+      "req": {
+        "agent_id": "cs1",
+        "purpose": "cs_draft",
+        "tool": "issue_refund",
+        "human_approval": false
+      },
+      "got": "deny",
+      "why": "needs_approval",
+      "ok": true
+    },
+    {
+      "req": {
+        "agent_id": "cs1",
+        "purpose": "cs_draft",
+        "tool": "issue_refund",
+        "human_approval": true,
+        "amount_usd": 40
+      },
+      "got": "allow",
+      "why": "ok",
+      "ok": true
+    },
+    {
+      "req": {
+        "purpose": "cs_draft",
+        "tool": "lookup"
+      },
+      "got": "deny",
+      "why": "no_identity",
+      "ok": true
+    }
+  ],
+  "pass": true
+}
