@@ -1,0 +1,9 @@
+{
+  "costs": {
+    "naive": 10000,
+    "downscale": 4000,
+    "downscale_cache": 1550
+  },
+  "order_id": "A-1042",
+  "pass": true
+}
