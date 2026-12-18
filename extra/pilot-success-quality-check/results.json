@@ -1,0 +1,21 @@
+{
+  "hidden": {
+    "decision": "faster_but_quality_worse",
+    "faster": true,
+    "quality_ok": false
+  },
+  "win": {
+    "decision": "win",
+    "faster": true,
+    "quality_ok": true
+  },
+  "no_plan": {
+    "decision": "not_ready",
+    "missing": [
+      "baseline_minutes",
+      "win_minutes",
+      "quality_reviews"
+    ]
+  },
+  "pass": true
+}
