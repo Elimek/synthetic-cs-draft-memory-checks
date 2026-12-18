@@ -1,0 +1,25 @@
+{
+  "order_id": "A-1042",
+  "amount_usd": 40,
+  "phase": "refund_draft",
+  "turns": [
+    {
+      "type": "user",
+      "text": "Where is A-1042?"
+    },
+    {
+      "type": "agent",
+      "text": "Looking up shipment"
+    },
+    {
+      "type": "switch_to_refund",
+      "text": "Please refund 40 USD"
+    }
+  ],
+  "pending_draft": {
+    "order_id": "A-1042",
+    "amount_usd": 40,
+    "status": "needs_human",
+    "auto_execute": false
+  }
+}
