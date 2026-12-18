@@ -1,0 +1,39 @@
+{
+  "bad": [
+    {
+      "smell": "spinner_no_cancel",
+      "hit": true
+    },
+    {
+      "smell": "raw_tool_json",
+      "hit": true
+    },
+    {
+      "smell": "auto_send_without_confirm",
+      "hit": true
+    },
+    {
+      "smell": "no_source_citation",
+      "hit": true
+    }
+  ],
+  "good": [
+    {
+      "smell": "spinner_no_cancel",
+      "hit": false
+    },
+    {
+      "smell": "raw_tool_json",
+      "hit": false
+    },
+    {
+      "smell": "auto_send_without_confirm",
+      "hit": false
+    },
+    {
+      "smell": "no_source_citation",
+      "hit": false
+    }
+  ],
+  "pass": true
+}
