@@ -1,0 +1,42 @@
+{
+  "approve": {
+    "status": "draft_ready",
+    "log": [
+      {
+        "agent": "proposer",
+        "proposal": {
+          "order_id": "A-1042",
+          "amount_usd": 40,
+          "action": "refund_draft"
+        }
+      },
+      {
+        "human": "approve"
+      },
+      {
+        "agent": "executor",
+        "did": "draft_only",
+        "auto_execute": false
+      }
+    ],
+    "sent": 0
+  },
+  "reject": {
+    "status": "stopped",
+    "log": [
+      {
+        "agent": "proposer",
+        "proposal": {
+          "order_id": "A-1042",
+          "amount_usd": 40,
+          "action": "refund_draft"
+        }
+      },
+      {
+        "human": "reject"
+      }
+    ],
+    "sent": 0
+  },
+  "pass": true
+}
