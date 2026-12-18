@@ -1,0 +1,36 @@
+{
+  "missing": {
+    "status": "need_order_id",
+    "steps": [
+      "intent_match:start_return",
+      "prompt_missing:order_id"
+    ]
+  },
+  "denied": {
+    "status": "denied",
+    "steps": [
+      "intent_match:start_return",
+      "authorization",
+      "deny_unauthorized"
+    ]
+  },
+  "waiting": {
+    "status": "awaiting_confirmation",
+    "steps": [
+      "intent_match:start_return",
+      "authorization",
+      "require_confirmation_before_write"
+    ],
+    "executed": false
+  },
+  "confirmed": {
+    "status": "confirmed_draft_only",
+    "steps": [
+      "intent_match:start_return",
+      "authorization",
+      "would_call_api_but_fixture_stops"
+    ],
+    "executed": false
+  },
+  "pass": true
+}
