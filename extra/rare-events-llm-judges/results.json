@@ -1,0 +1,16 @@
+{
+  "tight_budget": {
+    "est": 200.0,
+    "var_unflag": 28880.000000000007,
+    "var_flag": 10.000000000000002,
+    "unflag_share": 0.9996538594669436
+  },
+  "more_unflag_review": {
+    "est": 19.5,
+    "var_unflag": 44.673750000000005,
+    "var_flag": 10.000000000000002,
+    "unflag_share": 0.8170968700701742
+  },
+  "pass": true,
+  "note": "shape only; not paper numbers"
+}
