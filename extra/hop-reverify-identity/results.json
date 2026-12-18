@@ -1,0 +1,24 @@
+{
+  "good": [
+    {
+      "hop": "orders",
+      "result": "verified"
+    },
+    {
+      "hop": "refunds",
+      "result": "verified"
+    }
+  ],
+  "missing": [
+    {
+      "hop": "orders",
+      "result": "verified"
+    },
+    {
+      "hop": "refunds",
+      "result": "stop_identity_missing"
+    }
+  ],
+  "pass": true,
+  "order_id": "A-1042"
+}
