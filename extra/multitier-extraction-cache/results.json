@@ -1,0 +1,11 @@
+{
+  "first_calls": 2,
+  "after_followups": 2,
+  "followup_hits": [
+    true,
+    true,
+    true
+  ],
+  "pass": true,
+  "note": "synthetic shape; not AWS reproduction"
+}
