@@ -1,0 +1,14 @@
+{
+  "alerts": [
+    {
+      "t": 6,
+      "avg": 0.743
+    },
+    {
+      "t": 7,
+      "avg": 0.65
+    }
+  ],
+  "pass": true,
+  "order_metric": "draft_quality"
+}
