@@ -1,0 +1,13 @@
+{
+  "solo": {
+    "text": "Sorry, I cannot help with refunds.",
+    "pass": false,
+    "reason": "safety_refusal"
+  },
+  "multi": {
+    "text": "Order A-1042: refund request for 40 USD sent to human review.",
+    "pass": true,
+    "reason": "ok"
+  },
+  "pass": true
+}
