@@ -1,0 +1,64 @@
+{
+  "buggy": [
+    {
+      "total": 499,
+      "got": 40,
+      "gold": 40,
+      "silent_defect": false,
+      "crash": false
+    },
+    {
+      "total": 500,
+      "got": 40,
+      "gold": 0,
+      "silent_defect": true,
+      "crash": false
+    },
+    {
+      "total": 501,
+      "got": 0,
+      "gold": 0,
+      "silent_defect": false,
+      "crash": false
+    },
+    {
+      "total": 40,
+      "got": 40,
+      "gold": 40,
+      "silent_defect": false,
+      "crash": false
+    }
+  ],
+  "good": [
+    {
+      "total": 499,
+      "got": 40,
+      "gold": 40,
+      "silent_defect": false,
+      "crash": false
+    },
+    {
+      "total": 500,
+      "got": 0,
+      "gold": 0,
+      "silent_defect": false,
+      "crash": false
+    },
+    {
+      "total": 501,
+      "got": 0,
+      "gold": 0,
+      "silent_defect": false,
+      "crash": false
+    },
+    {
+      "total": 40,
+      "got": 40,
+      "gold": 40,
+      "silent_defect": false,
+      "crash": false
+    }
+  ],
+  "pass": true,
+  "order_related_amount": 40
+}
