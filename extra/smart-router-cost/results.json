@@ -1,0 +1,30 @@
+{
+  "rows": [
+    {
+      "id": "t1",
+      "money": false,
+      "confidence": 0.9,
+      "tokens": 100,
+      "model": "cheap"
+    },
+    {
+      "id": "t2",
+      "money": true,
+      "confidence": 0.95,
+      "tokens": 100,
+      "order_id": "A-1042",
+      "amount_usd": 40,
+      "model": "strong"
+    },
+    {
+      "id": "t3",
+      "money": false,
+      "confidence": 0.5,
+      "tokens": 100,
+      "model": "strong"
+    }
+  ],
+  "spend": 210.0,
+  "naive": 300.0,
+  "pass": true
+}
