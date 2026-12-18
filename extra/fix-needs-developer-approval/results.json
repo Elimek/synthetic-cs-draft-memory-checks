@@ -1,0 +1,15 @@
+{
+  "waiting": {
+    "order_id": "A-1042",
+    "proposal": "route billing question to billing team",
+    "applied": false,
+    "status": "awaiting_developer_approval"
+  },
+  "approved": {
+    "order_id": "A-1042",
+    "proposal": "route billing question to billing team",
+    "applied": false,
+    "status": "approved_still_local_draft"
+  },
+  "pass": true
+}
