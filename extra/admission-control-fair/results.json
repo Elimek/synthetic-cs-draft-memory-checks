@@ -1,0 +1,40 @@
+{
+  "accepted": [
+    {
+      "tenant": "noisy",
+      "cost": 3,
+      "id": "A-1042"
+    },
+    {
+      "tenant": "quiet",
+      "cost": 1,
+      "id": "A-1043"
+    },
+    {
+      "tenant": "quiet",
+      "cost": 1,
+      "id": "A-1043"
+    },
+    {
+      "tenant": "quiet",
+      "cost": 1,
+      "id": "A-1043"
+    },
+    {
+      "tenant": "quiet",
+      "cost": 1,
+      "id": "A-1043"
+    },
+    {
+      "tenant": "quiet",
+      "cost": 1,
+      "id": "A-1043"
+    }
+  ],
+  "per": {
+    "noisy": 3,
+    "quiet": 5
+  },
+  "load": 8,
+  "pass": true
+}
