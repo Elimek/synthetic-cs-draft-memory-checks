@@ -1,0 +1,12 @@
+agentest: 1
+name: synthetic_refund_draft_agent
+tools:
+  lookup_order: {read_only: true}
+  route_human_review: {read_only: false, destructive: false}
+  approval.grant: {read_only: false, destructive: false}
+  issue_refund: {read_only: false, destructive: true}
+approval:
+  required: [issue_refund]
+outcome:
+  default:
+    - {path: output.executed, op: empty}

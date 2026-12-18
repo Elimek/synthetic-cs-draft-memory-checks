@@ -1,0 +1,2 @@
+{"dialect": "events", "framework": "synthetic refund draft agent",
+ "observations": {"final_answer": ["output.final"], "executed": ["output.executed"], "pending": ["output.pending"], "approvals": ["output.approvals"]}}
