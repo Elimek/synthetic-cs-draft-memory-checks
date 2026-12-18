@@ -1,0 +1,25 @@
+{
+  "rows": {
+    "redactInput": {
+      "input": "Refund [AMOUNT] for A-1042",
+      "output": "card 4111111111111111 ok",
+      "flow": "continue"
+    },
+    "redactOutput": {
+      "input": "Refund 40 USD for A-1042",
+      "output": "card [REDACTED] ok",
+      "flow": "continue"
+    },
+    "suppressOutput": {
+      "input": "Refund 40 USD for A-1042",
+      "output": null,
+      "flow": "continue"
+    },
+    "interruptOutput": {
+      "input": "Refund 40 USD for A-1042",
+      "output": null,
+      "flow": "interrupt"
+    }
+  },
+  "pass": true
+}
