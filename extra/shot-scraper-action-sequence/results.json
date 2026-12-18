@@ -1,0 +1,25 @@
+{
+  "good": {
+    "ok": true,
+    "unknown": [],
+    "order": [
+      "open",
+      "click",
+      "wait",
+      "screenshot"
+    ]
+  },
+  "bad": {
+    "ok": false,
+    "unknown": [
+      "explode"
+    ],
+    "order": [
+      "open",
+      "explode",
+      "screenshot"
+    ]
+  },
+  "pass": true,
+  "order_id": "A-1042"
+}
