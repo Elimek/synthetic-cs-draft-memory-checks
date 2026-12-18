@@ -1,0 +1,14 @@
+{
+  "denied": "deny_missing_manage_llm_models",
+  "yaml": "yaml_takes_priority",
+  "changed": "changed",
+  "history": [
+    {
+      "who": "admin",
+      "model": "draft-small",
+      "action": "allow"
+    }
+  ],
+  "pass": true,
+  "order_id": "A-1042"
+}
