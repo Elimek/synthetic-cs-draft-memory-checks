@@ -1,0 +1,10 @@
+{
+  "rows": {
+    "cs_own": "allow",
+    "cs_payroll": "deny_no_file_permission",
+    "cs_payroll_copy": "deny_copy_bypasses_permission"
+  },
+  "pass": true,
+  "order_id": "A-1042",
+  "amount_usd": 40
+}
