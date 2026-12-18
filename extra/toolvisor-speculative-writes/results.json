@@ -1,0 +1,11 @@
+{
+  "live_before_commit_unchanged": true,
+  "merged_view": {
+    "amount_usd": 40,
+    "refunds": 1,
+    "status": "refund_drafted"
+  },
+  "after_abort": true,
+  "committed_note": true,
+  "pass": true
+}
