@@ -1,0 +1,23 @@
+{
+  "a": {
+    "source": "dataset",
+    "identity": "cs-user",
+    "named_by_user": false
+  },
+  "b": {
+    "source": "dashboard",
+    "identity": "cs-user",
+    "named_by_user": false
+  },
+  "c": {
+    "source": "agent",
+    "identity": "cs-user",
+    "named_by_user": false
+  },
+  "d": {
+    "source": null,
+    "reason": "no_identity"
+  },
+  "pass": true,
+  "amount_usd": 40
+}
