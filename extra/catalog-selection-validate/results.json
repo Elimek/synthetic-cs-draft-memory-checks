@@ -1,0 +1,26 @@
+{
+  "good": {
+    "ok": true,
+    "bad": []
+  },
+  "missing": {
+    "ok": false,
+    "bad": [
+      {
+        "sku": "sku-9",
+        "reason": "not_in_catalog"
+      }
+    ]
+  },
+  "stock": {
+    "ok": false,
+    "bad": [
+      {
+        "sku": "sku-2",
+        "reason": "not_in_stock"
+      }
+    ]
+  },
+  "pass": true,
+  "order_id": "A-1042"
+}
