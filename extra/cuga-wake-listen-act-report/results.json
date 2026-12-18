@@ -1,0 +1,40 @@
+{
+  "log": [
+    {
+      "step": "wake",
+      "event": "refund_request"
+    },
+    {
+      "step": "listen",
+      "payload": {
+        "order_id": "A-1042",
+        "amount_usd": 40
+      }
+    },
+    {
+      "step": "act",
+      "action": {
+        "type": "draft_refund",
+        "order_id": "A-1042",
+        "amount_usd": 40,
+        "status": "needs_human"
+      }
+    },
+    {
+      "step": "report",
+      "report": {
+        "event": "refund_request",
+        "action": "draft_refund",
+        "auto_execute": false,
+        "order_id": "A-1042"
+      }
+    }
+  ],
+  "report": {
+    "event": "refund_request",
+    "action": "draft_refund",
+    "auto_execute": false,
+    "order_id": "A-1042"
+  },
+  "pass": true
+}
