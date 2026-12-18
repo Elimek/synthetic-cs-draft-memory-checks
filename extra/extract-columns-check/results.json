@@ -1,0 +1,47 @@
+{
+  "extracted": [
+    {
+      "order_id": "A-1042",
+      "amount_usd": 40,
+      "status_id": 1
+    },
+    {
+      "order_id": "A-1043",
+      "amount_usd": 15,
+      "status_id": 1
+    },
+    {
+      "order_id": "A-1044",
+      "amount_usd": 40,
+      "status_id": 2
+    }
+  ],
+  "lookup": [
+    {
+      "id": 1,
+      "status": "delivered"
+    },
+    {
+      "id": 2,
+      "status": "pending"
+    }
+  ],
+  "reconstructed": [
+    {
+      "order_id": "A-1042",
+      "amount_usd": 40,
+      "status": "delivered"
+    },
+    {
+      "order_id": "A-1043",
+      "amount_usd": 15,
+      "status": "delivered"
+    },
+    {
+      "order_id": "A-1044",
+      "amount_usd": 40,
+      "status": "pending"
+    }
+  ],
+  "pass": true
+}
