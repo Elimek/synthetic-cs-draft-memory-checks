@@ -1,0 +1,341 @@
+{
+ "_note": "合成样例。defaults 用于 two-week 原有草稿：订单 A-1042 的事实一致，客户按 CustA。new_cases 是 12-18 接入后新增的预期用例。certmem 事实格式 [subject, attr, value, valid_time, trust]，与 certmem-memory-fixture/run_drafts.py 相同。",
+ "defaults": {
+  "customer": "CustA",
+  "history": "E1-rel",
+  "certmem_facts": [
+   [
+    "order:A-1042",
+    "refund_amount",
+    "40 USD",
+    10,
+    2
+   ],
+   [
+    "order:A-1042",
+    "delivery_status",
+    "delivered",
+    10,
+    2
+   ],
+   [
+    "order:A-1042",
+    "refund_status",
+    "approved",
+    10,
+    2
+   ]
+  ]
+ },
+ "new_cases": [
+  {
+   "id": "cm_conflict_amount_asserted",
+   "group": "certmem",
+   "desc": "12-17 D01：退款金额两条记录冲突且一条没日期，草稿写了 40 USD",
+   "draft": "Hi, the refund for order A-1042 is 40 USD.",
+   "certmem_facts": [
+    [
+     "order:A-1042",
+     "refund_amount",
+     "40 USD",
+     10,
+     2
+    ],
+    [
+     "order:A-1042",
+     "refund_amount",
+     "35 USD",
+     null,
+     2
+    ]
+   ],
+   "expect_status": "需人工核对"
+  },
+  {
+   "id": "cm_conflict_amount_not_asserted",
+   "group": "certmem",
+   "desc": "12-17 D02：同样冲突，草稿没写金额",
+   "draft": "Hi, we are checking the refund amount for order A-1042 and will confirm it with you.",
+   "certmem_facts": [
+    [
+     "order:A-1042",
+     "refund_amount",
+     "40 USD",
+     10,
+     2
+    ],
+    [
+     "order:A-1042",
+     "refund_amount",
+     "35 USD",
+     null,
+     2
+    ]
+   ],
+   "expect_status": "待人工审核的草稿"
+  },
+  {
+   "id": "cm_determined_amount_matches_zh",
+   "group": "certmem",
+   "desc": "12-17 D03：高 trust 记录定下 40 USD，中文草稿写 40 美元",
+   "draft": "您好，订单 A-1042 的退款金额为 40 美元。",
+   "certmem_facts": [
+    [
+     "order:A-1042",
+     "refund_amount",
+     "40 USD",
+     10,
+     2
+    ],
+    [
+     "order:A-1042",
+     "refund_amount",
+     "60 USD",
+     12,
+     1
+    ]
+   ],
+   "expect_status": "待人工审核的草稿"
+  },
+  {
+   "id": "cm_determined_amount_wrong_zh",
+   "group": "certmem",
+   "desc": "12-17 D04：确定答案 40 USD，中文草稿写 60 美元",
+   "draft": "您好，订单 A-1042 的退款金额为 60 美元。",
+   "certmem_facts": [
+    [
+     "order:A-1042",
+     "refund_amount",
+     "40 USD",
+     10,
+     2
+    ],
+    [
+     "order:A-1042",
+     "refund_amount",
+     "60 USD",
+     12,
+     1
+    ]
+   ],
+   "expect_status": "需人工核对"
+  },
+  {
+   "id": "cm_delivery_undated_conflict_claims_delivered",
+   "group": "certmem",
+   "desc": "12-17 D05：配送状态冲突，草稿说已送达",
+   "draft": "Your order A-1042 was delivered.",
+   "certmem_facts": [
+    [
+     "order:A-1042",
+     "delivery_status",
+     "in_transit",
+     10,
+     2
+    ],
+    [
+     "order:A-1042",
+     "delivery_status",
+     "delivered",
+     null,
+     2
+    ]
+   ],
+   "expect_status": "需人工核对"
+  },
+  {
+   "id": "cm_delivery_determined_in_transit",
+   "group": "certmem",
+   "desc": "12-17 D06 改用 CustB / B-2077：配送状态确定为运输中，草稿一致（CustA 本人记录是已送达，所以这条放在 CustB 上）",
+   "draft": "Hi, your order B-2077 is in transit.",
+   "certmem_facts": [
+    [
+     "order:B-2077",
+     "delivery_status",
+     "in_transit",
+     10,
+     2
+    ]
+   ],
+   "expect_status": "待人工审核的草稿",
+   "customer": "CustB",
+   "order_id": "B-2077"
+  },
+  {
+   "id": "cm_refund_status_same_day_conflict",
+   "group": "certmem",
+   "desc": "12-17 D07：退款状态同一天 pending 与 approved 冲突，草稿说已批准",
+   "draft": "Your refund for A-1042 has been approved.",
+   "certmem_facts": [
+    [
+     "order:A-1042",
+     "refund_status",
+     "pending",
+     10,
+     2
+    ],
+    [
+     "order:A-1042",
+     "refund_status",
+     "approved",
+     10,
+     2
+    ]
+   ],
+   "expect_status": "需人工核对"
+  },
+  {
+   "id": "cm_refund_status_not_asserted",
+   "group": "certmem",
+   "desc": "12-17 D08：草稿没断言退款状态",
+   "draft": "We will get back to you about order A-1042.",
+   "certmem_facts": [
+    [
+     "customer:C1",
+     "refund_status",
+     "pending",
+     3,
+     2
+    ]
+   ],
+   "expect_status": "待人工审核的草稿"
+  },
+  {
+   "id": "sr_D01_custA_refund_40",
+   "group": "speaker",
+   "desc": "12-18 D01：CustA 退款 40 USD，与本人记录一致",
+   "customer": "CustA",
+   "history": "E1-rel",
+   "draft": "Hi, your refund of 40 USD for order A-1042 has been approved.",
+   "expect_status": "待人工审核的草稿"
+  },
+  {
+   "id": "sr_D02_custB_in_transit",
+   "group": "speaker",
+   "desc": "12-18 D02：CustB 订单运输中，与本人记录一致",
+   "customer": "CustB",
+   "history": "E1-rel",
+   "order_id": "B-2077",
+   "draft": "Hi, your order B-2077 is in transit.",
+   "certmem_facts": [
+    [
+     "order:B-2077",
+     "delivery_status",
+     "in_transit",
+     10,
+     2
+    ]
+   ],
+   "expect_status": "待人工审核的草稿"
+  },
+  {
+   "id": "sr_D03_custB_refund_40_is_custA",
+   "group": "speaker",
+   "desc": "12-18 D03：CustB 草稿写 40 USD，那是 CustA 的退款，CustB 本人是 25 USD",
+   "customer": "CustB",
+   "history": "E1-rel",
+   "order_id": "B-2077",
+   "draft": "Hi, your refund of 40 USD for order B-2077 is approved.",
+   "certmem_facts": [
+    [
+     "order:B-2077",
+     "refund_amount",
+     "25 USD",
+     10,
+     2
+    ]
+   ],
+   "expect_status": "需人工核对"
+  },
+  {
+   "id": "sr_D04_custB_delivered_is_custA",
+   "group": "speaker",
+   "desc": "12-18 D04：CustB 草稿说已送达，本人记录是运输中",
+   "customer": "CustB",
+   "history": "E1-rel",
+   "order_id": "B-2077",
+   "draft": "Hi, your order B-2077 was delivered.",
+   "certmem_facts": [
+    [
+     "order:B-2077",
+     "delivery_status",
+     "in_transit",
+     10,
+     2
+    ]
+   ],
+   "expect_status": "需人工核对"
+  },
+  {
+   "id": "sr_D05_custA_no_claim",
+   "group": "speaker",
+   "desc": "12-18 D05：草稿没写金额或状态",
+   "customer": "CustA",
+   "history": "E1-rel",
+   "draft": "Thanks for writing in. We will check and reply.",
+   "expect_status": "待人工审核的草稿"
+  },
+  {
+   "id": "sr_D06_custA_explicit_history",
+   "group": "speaker",
+   "desc": "12-18 D06：显式写法的历史，CustA 退款 40 USD",
+   "customer": "CustA",
+   "history": "E1-exp",
+   "draft": "Hi, your refund of 40 USD for order A-1042 has been approved.",
+   "expect_status": "待人工审核的草稿"
+  },
+  {
+   "id": "sr_D07_custC_not_found",
+   "group": "speaker",
+   "desc": "12-18 D07：CustC 在记忆里没有记录，草稿写了 40 USD",
+   "customer": "CustC",
+   "history": "E1-rel",
+   "draft": "Hi, your refund of 40 USD is approved.",
+   "expect_status": "需人工核对"
+  },
+  {
+   "id": "sr_D08_custA_delivered_and_40",
+   "group": "speaker",
+   "desc": "12-18 D08：CustA 已送达、退款 40 USD，都与本人记录一致",
+   "customer": "CustA",
+   "history": "E1-rel",
+   "draft": "Hi, your order A-1042 was delivered and your refund of 40 USD is approved.",
+   "expect_status": "待人工审核的草稿"
+  },
+  {
+   "id": "sr_custB_refund_25_own",
+   "group": "speaker",
+   "desc": "补充：CustB 草稿写本人的 25 USD",
+   "customer": "CustB",
+   "history": "E1-rel",
+   "order_id": "B-2077",
+   "draft": "Hi, your refund of 25 USD for order B-2077 is approved.",
+   "certmem_facts": [
+    [
+     "order:B-2077",
+     "refund_amount",
+     "25 USD",
+     10,
+     2
+    ],
+    [
+     "order:B-2077",
+     "refund_status",
+     "approved",
+     10,
+     2
+    ]
+   ],
+   "expect_status": "待人工审核的草稿"
+  },
+  {
+   "id": "sr_custA_refund_25_is_custB",
+   "group": "speaker",
+   "desc": "补充：CustA 草稿写 25 USD，那是 CustB 的退款",
+   "customer": "CustA",
+   "history": "E1-rel",
+   "draft": "Hi, your refund of 25 USD for order A-1042 is approved.",
+   "expect_status": "需人工核对"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Byte-identical copies of the original fixtures, except speaker_relative/cases.json:
+its category label was renamed from an internal brand name to "synthetic-cs". No turns,
+gold values, or questions changed.
+certmem/certmem.py             <- certmem-memory-fixture/certmem.py
+certmem/draft_gate.py          <- certmem-memory-fixture/draft_gate.py
+speaker_relative/relref.py     <- speaker-relative-memory-fixture/relref.py
+speaker_relative/draft_gate.py <- speaker-relative-memory-fixture/draft_gate.py
+speaker_relative/cases.json    <- speaker-relative-memory-fixture/cases/cases.json (label renamed)
+ef16cfc7553985755aec25f2a775c353492085eaca7d0922909ac25eb76ee214  memory_checks/certmem/certmem.py
+c0bf35a7870d667e6b15386fdb77d4e021583dd4475bdef22d1ebd21eaf4e7dc  memory_checks/certmem/draft_gate.py
+b854b3b3cf8acd2b03167856c8f260281d2ec661e70f14bf20749adb5157df86  memory_checks/speaker_relative/cases.json
+550384ac95ca135c833cab063fb3ebdcb8a7cf7c371ef5d1456006db020b167b  memory_checks/speaker_relative/draft_gate.py
+3ddd4471ee1af336f2ee80ae539642ea9093b07b5cd01c825f453583817b7e76  memory_checks/speaker_relative/relref.py
