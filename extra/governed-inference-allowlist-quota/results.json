@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "model": "draft-small",
+      "got": "allow",
+      "expect": "allow",
+      "ok": true,
+      "order_id": "A-1042",
+      "amount_usd": 40
+    },
+    {
+      "model": "other-model",
+      "got": "deny_model_not_allowed",
+      "expect": "deny_model_not_allowed",
+      "ok": true,
+      "order_id": "A-1042",
+      "amount_usd": 40
+    },
+    {
+      "model": "draft-strong",
+      "got": "deny_quota",
+      "expect": "deny_quota",
+      "ok": true,
+      "order_id": "A-1042",
+      "amount_usd": 40
+    }
+  ],
+  "pass": true
+}
